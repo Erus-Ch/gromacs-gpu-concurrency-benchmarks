@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GROMACS 2026.1 GPU Concurrency Benchmark: RTX PRO 6000 Blackwell vs RTX A4000</title><meta name="description" content="Measured 24,040-atom RNase GROMACS benchmarks: NVIDIA MPS, CUDA Graphs, concurrency and CPU threads on RTX PRO 6000 Blackwell and RTX A4000. Data and reproducible scripts.">
+<title>GROMACS 2026.1 GPU Concurrency Benchmark: RTX PRO 6000, RTX A4000 and RTX 5060</title><meta name="description" content="Measured 24,040-atom RNase GROMACS benchmarks on RTX PRO 6000 Blackwell, RTX A4000 and RTX 5060 8GB: CUDA MPS, CUDA Graphs, concurrency and CPU threads.">
 <link rel="canonical" href="https://erus-ch.github.io/gromacs-gpu-concurrency-benchmarks/">
-<meta property="og:type" content="article"><meta property="og:title" content="GROMACS 2026.1 GPU Concurrency Benchmark: RTX PRO 6000 Blackwell vs RTX A4000">
-<meta property="og:description" content="Measured 24,040-atom RNase GROMACS benchmarks: NVIDIA MPS, CUDA Graphs, concurrency and CPU threads on RTX PRO 6000 Blackwell and RTX A4000. Data and reproducible scripts."><meta property="og:url" content="https://erus-ch.github.io/gromacs-gpu-concurrency-benchmarks/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "GROMACS 2026.1 GPU Concurrency Benchmark: RTX PRO 6000 Blackwell vs RTX A4000", "description": "Measured 24,040-atom RNase GROMACS benchmarks: NVIDIA MPS, CUDA Graphs, concurrency and CPU threads on RTX PRO 6000 Blackwell and RTX A4000. Data and reproducible scripts.", "url": "https://erus-ch.github.io/gromacs-gpu-concurrency-benchmarks/", "inLanguage": "en", "keywords": ["gromacs", "molecular-dynamics", "gpu-benchmark", "cuda", "cuda-mps", "cuda-graphs", "blackwell", "rtx-a4000", "openmp", "high-performance-computing", "benchmarking"], "citation": "https://doi.org/10.5281/zenodo.3893789", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://erus-ch.github.io/gromacs-gpu-concurrency-benchmarks/configuration_summary.csv"}}</script>
+<meta property="og:type" content="article"><meta property="og:title" content="GROMACS 2026.1 GPU Concurrency Benchmark: RTX PRO 6000, RTX A4000 and RTX 5060">
+<meta property="og:description" content="Measured 24,040-atom RNase GROMACS benchmarks on RTX PRO 6000 Blackwell, RTX A4000 and RTX 5060 8GB: CUDA MPS, CUDA Graphs, concurrency and CPU threads."><meta property="og:url" content="https://erus-ch.github.io/gromacs-gpu-concurrency-benchmarks/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "GROMACS 2026.1 GPU Concurrency Benchmark: RTX PRO 6000, RTX A4000 and RTX 5060", "description": "Measured 24,040-atom RNase GROMACS benchmarks on RTX PRO 6000 Blackwell, RTX A4000 and RTX 5060 8GB: CUDA MPS, CUDA Graphs, concurrency and CPU threads.", "url": "https://erus-ch.github.io/gromacs-gpu-concurrency-benchmarks/", "inLanguage": "en", "keywords": ["gromacs", "molecular-dynamics", "gpu-benchmark", "cuda", "cuda-mps", "cuda-graphs", "blackwell", "rtx-a4000", "openmp", "high-performance-computing", "benchmarking", "rtx-5060"], "citation": "https://doi.org/10.5281/zenodo.3893789", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://erus-ch.github.io/gromacs-gpu-concurrency-benchmarks/configuration_summary.csv"}}</script>
 <style>
 :root{color-scheme:light;--ink:#202420;--muted:#596159;--line:#dce1db;--accent:#477400}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -24,18 +24,19 @@ figure{margin:20px 0 0}img{display:block;width:100%;height:auto}figcaption{margi
 <nav aria-label="Main navigation"><a href="#results">Results</a><a href="#scaling">Scaling</a><a href="#configuration">Test configuration</a><a href="#data">Data &amp; methods</a><a href="https://github.com/Erus-Ch/gromacs-gpu-concurrency-benchmarks">GitHub ↗</a></nav>
 <header><span class="eyebrow">Molecular dynamics · Performance benchmark</span>
 <h1>GROMACS GPU concurrency</h1>
-<p>RTX PRO 6000 Blackwell and RTX A4000 · RNase cubic, 24,040 atoms · GROMACS 2026.1</p>
+<p>RTX PRO 6000 Blackwell, RTX A4000 and RTX 5060 8GB · RNase cubic, 24,040 atoms · GROMACS 2026.1</p>
 </header>
 <section id="results"><h2>Confirmed throughput</h2>
 <div class="table-wrap" role="region" aria-label="Confirmed throughput table" tabindex="0"><table>
-<caption>MPS enabled · GPU bonded + CUDA Graphs · Throughput in ns/day</caption>
-<thead><tr><th scope="col">GPU</th><th scope="col">Jobs × threads</th><th scope="col">CPU workers</th><th scope="col">Aggregate<br><small>mean ± sample SD</small></th><th scope="col">Full batch<br><small>mean</small></th><th scope="col">Batches</th></tr></thead>
-<tbody><tr><th scope="row">RTX PRO 6000 Blackwell</th><td>8 × 3</td><td>24</td><td><strong>4,711.8</strong> ± 20.9</td><td>4,417.5</td><td>3</td></tr><tr><th scope="row">RTX PRO 6000 Blackwell · fewer CPU workers</th><td>12 × 1</td><td>12</td><td><strong>4,556.0</strong> ± 256.8</td><td>4,301.3</td><td>3</td></tr><tr><th scope="row">RTX A4000</th><td>4 × 2</td><td>8</td><td><strong>929.3</strong> ± 0.006</td><td>912.5</td><td>2</td></tr></tbody></table></div>
+<caption>MPS enabled · Throughput in ns/day</caption>
+<thead><tr><th scope="col">GPU</th><th scope="col">Jobs × threads</th><th scope="col">CPU workers</th><th scope="col">Execution path</th><th scope="col">Aggregate<br><small>mean ± sample SD</small></th><th scope="col">Full batch<br><small>mean</small></th><th scope="col">Batches</th></tr></thead>
+<tbody><tr><th scope="row">RTX PRO 6000 Blackwell</th><td>8 × 3</td><td>24</td><td>GPU bonded + CUDA Graphs</td><td><strong>4,711.8</strong> ± 20.9</td><td>4,417.5</td><td>3</td></tr><tr><th scope="row">RTX PRO 6000 Blackwell · fewer CPU workers</th><td>12 × 1</td><td>12</td><td>GPU bonded + CUDA Graphs</td><td><strong>4,556.0</strong> ± 256.8</td><td>4,301.3</td><td>3</td></tr><tr><th scope="row">RTX A4000</th><td>4 × 2</td><td>8</td><td>GPU bonded + CUDA Graphs</td><td><strong>929.3</strong> ± 0.006</td><td>912.5</td><td>2</td></tr><tr><th scope="row">RTX 5060 8GB</th><td>4 × 4</td><td>16</td><td>Auto bonded</td><td><strong>1,251.8</strong> ± 2.4</td><td>1,218.6</td><td>3</td></tr></tbody></table></div>
 <p class="note">Each job uses one thread-MPI rank. CPU workers = jobs × OpenMP threads per job; MPS and driver helper threads are additional. Aggregate throughput sums each job’s post-warm-up rate. Full-batch throughput includes startup, warm-up and completion tails.</p>
 <ul class="findings">
 <li><strong>Blackwell:</strong> 8 × 3 produced the highest confirmed mean, 2.97× the fastest confirmed single-job setting (1 × 4, 1,584.5 ± 114.8 ns/day). The comparison combines concurrency and MPS.</li>
 <li><strong>CPU allocation:</strong> 12 × 1 retained 96.7% of Blackwell’s peak mean with half the nominal CPU workers; batch variability was higher.</li>
 <li><strong>A4000:</strong> 4 × 2 reached approximately 929 ns/day with either auto bonded (929.0 ± 0.4) or GPU bonded + Graphs. The measurements show no clear advantage for the latter.</li>
+<li><strong>RTX 5060 8GB:</strong> 4 × 4 reached 1,251.8 ns/day, 1.32× the fastest confirmed single-job setting. 4 × 1 retained 97.9% of the peak with four workers. Task GPU memory peaked at 596 MiB.</li>
 </ul>
 <figure><img src="confirmed_throughput.png" width="1400" alt="Confirmation batches for single-job and concurrent GROMACS configurations"><figcaption>Confirmation measurements. Dots represent individual batches; repetition counts for all configurations are in the <a href="https://github.com/Erus-Ch/gromacs-gpu-concurrency-benchmarks/blob/main/REPORT.md#longer-confirmation-runs">full results table</a>.</figcaption></figure>
 </section>
@@ -53,9 +54,10 @@ figure{margin:20px 0 0}img{display:block;width:100%;height:auto}figcaption{margi
 <tr><th scope="row">OS / GCC</th><td>Ubuntu 26.04.1 LTS / 13.4.0</td><td>Ubuntu 24.04.4 LTS / 13.3.0</td></tr>
 <tr><th scope="row">GROMACS build</th><td>AVX2 · sm_120</td><td>AVX-512 · sm_86</td></tr>
 </tbody></table></div>
-<p><strong>Software:</strong> GROMACS 2026.1, mixed precision; CUDA 13.1.115; FFTW 3.3.10; NVIDIA driver 595.99.02. Blackwell used a declaration-only CUDA/glibc compatibility patch, documented in the <a href="https://github.com/Erus-Ch/gromacs-gpu-concurrency-benchmarks/blob/main/REPORT.md#hardware-and-controlled-setup">build notes</a>.</p>
+<p><strong>RTX 5060 8GB:</strong> Ryzen 7 5700X, 8 cores and 16 threads. Ubuntu 26.04.1 LTS, NVIDIA driver 620.73.04, 145 W power limit, AVX2 / sm_120 GROMACS build.</p>
+<p><strong>Software:</strong> GROMACS 2026.1 with mixed precision, CUDA 13.1.115 and FFTW 3.3.10. The original two systems used NVIDIA driver 595.99.02. The AVX2 / sm_120 build used a declaration-only CUDA/glibc compatibility patch, documented in the <a href="https://github.com/Erus-Ch/gromacs-gpu-concurrency-benchmarks/blob/main/REPORT.md#hardware-and-controlled-setup">build notes</a>.</p>
 <p><strong>Run settings:</strong> 2 fs timestep; one thread-MPI rank per job; GPU nonbonded and PME; <code>-update auto -notunepme -pin off</code>. The two paths used <code>-bonded auto</code> or <code>-bonded gpu</code> with <code>GMX_CUDA_GRAPH=1</code>. MPS used default scheduling with private pipes and no active-thread partition.</p>
-<p><strong>Protocol:</strong> screening, 80,000 steps with 20,000 excluded; confirmation, 200,000 steps with 40,000 excluded. All 79 completed batches (432 MD processes) passed the execution audit. Full search results and task memory measurements are available in the dataset.</p>
+<p><strong>Protocol:</strong> screening used 80,000 steps with 20,000 excluded. Confirmation used 200,000 steps with 40,000 excluded. The RTX 5060 used a 16-worker CPU budget and ran separately. The report details the execution audit and task memory measurements.</p>
 <p class="note">Results apply to this RNase workload and the tested configurations. Cross-workstation comparisons include CPU and build differences. Batch SD describes observed repeatability; the small sample counts do not establish an ordering between close configurations. A4000 4 × 1 auto bonded reached 933.4 ns/day in screening but did not receive longer confirmation.</p>
 </section>
 <section id="data"><h2>Data &amp; methods</h2>

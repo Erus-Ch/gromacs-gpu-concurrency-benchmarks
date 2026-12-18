@@ -14,7 +14,7 @@ a=p.parse_args();doc=json.loads(Path(a.study).read_text());raw=Path(a.raw)
 details=[]
 for r in doc['records']:
     errors=[];n=r['concurrency'];t=r['threads']
-    if n*t>24:errors.append('OpenMP budget exceeded')
+    if n*t>doc.get('cpu_budget_limit',24):errors.append('OpenMP budget exceeded')
     if len(r['tasks'])!=n:errors.append('Incorrect task count')
     if r['mps'] and r['mps_clients_verified']<n:errors.append('MPS client count not verified')
     for task in r['tasks']:

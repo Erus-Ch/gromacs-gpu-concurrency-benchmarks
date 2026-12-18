@@ -17,11 +17,15 @@ a = p.parse_args()
 root = Path(a.root)
 data = root/'data' if (root/'data/local-study.json').exists() else root
 public_settings = json.loads((root/'publication-settings.json').read_text()) if (root/'publication-settings.json').exists() else {}
-studies = [json.loads((data / f'{host}-study.json').read_text()) for host in ('local', 'remote')]
-labels = {studies[0]['hostname']: 'RTX PRO 6000 Blackwell', studies[1]['hostname']: 'RTX A4000'}
+hosts = ['local', 'remote']
+if (data/'rtx5060-study.json').exists():
+    hosts.append('rtx5060')
+studies = [json.loads((data / f'{host}-study.json').read_text()) for host in hosts]
+labels = dict(zip((doc['hostname'] for doc in studies),
+                  ('RTX PRO 6000 Blackwell', 'RTX A4000', 'RTX 5060 8GB')))
 aggregates = []
 all_records = []
-for doc,short in zip(studies,('local','remote')):
+for doc,short in zip(studies,hosts):
     memory={}
     memfile=data/f'{short}-task-memory.csv'
     if memfile.exists():
@@ -59,7 +63,7 @@ with (root/'configuration_summary.csv').open('w', newline='') as f:
 (root/'configuration_summary.json').write_text(json.dumps(aggregates,indent=2))
 
 plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False})
-fig,axes=plt.subplots(1,2,figsize=(11,4.3),layout='constrained')
+fig,axes=plt.subplots(1,len(studies),figsize=(5.5*len(studies),4.3),layout='constrained')
 for ax,doc in zip(axes,studies):
     for variant,color,label in [('auto','#35639f','Auto bonded'),('gpu-graphs','#d26a37','GPU bonded + CUDA Graphs')]:
         rows=sorted([r for r in aggregates if r['hostname']==doc['hostname'] and r['phase']=='screen' and r['concurrency']==1 and r['variant']==variant],key=lambda r:r['threads_per_md'])
@@ -69,18 +73,18 @@ for ax,doc in zip(axes,studies):
 fig.suptitle('RNase cubic · 24,040 atoms · single-task CPU scaling\nScreening measurements; one trajectory, one thread-MPI rank',fontsize=12)
 fig.savefig(root/'single_task_cpu_scaling.png',dpi=180);plt.close(fig)
 
-fig,axes=plt.subplots(1,2,figsize=(11,4.3),layout='constrained')
+fig,axes=plt.subplots(1,len(studies),figsize=(5.5*len(studies),4.3),layout='constrained')
 for ax,doc in zip(axes,studies):
     for variant,color,label in [('auto','#35639f','Auto bonded'),('gpu-graphs','#d26a37','GPU bonded + CUDA Graphs')]:
         rows=sorted([r for r in aggregates if r['hostname']==doc['hostname'] and r['phase']=='screen' and r['threads_per_md']==1 and r['variant']==variant],key=lambda r:r['concurrency'])
         ax.plot([r['concurrency'] for r in rows],[r['total_mean_ns_day'] for r in rows],marker='o',color=color,label=label)
-    ax.set(title=labels[doc['hostname']],xlabel='Concurrent independent MD jobs',ylabel='Sum of task rates (ns/day)',xticks=[1,2,4,8,12,16,20],ylim=(0,None))
+    ax.set(title=labels[doc['hostname']],xlabel='Concurrent independent MD jobs',ylabel='Sum of task rates (ns/day)',xticks=sorted({r['concurrency'] for r in aggregates if r['phase']=='screen' and r['threads_per_md']==1}),ylim=(0,None))
     ax.grid(alpha=.2);ax.legend(frameon=False,fontsize=8)
 fig.suptitle('Concurrency scaling · one OpenMP worker per MD\nOne-task points: MPS off; multi-task points: MPS on',fontsize=12)
 fig.savefig(root/'concurrency_scaling.png',dpi=180);plt.close(fig)
 
-fig,axes=plt.subplots(2,2,figsize=(13,8),layout='constrained')
-ns=[1,2,4,6,8,12,16,20];ts=[1,2,3,4,8]
+fig,axes=plt.subplots(len(studies),2,figsize=(13,4*len(studies)),layout='constrained')
+ns=sorted({r['concurrency'] for r in aggregates if r['phase']=='screen'});ts=[1,2,3,4,8]
 for row,doc in enumerate(studies):
     hostrows=[r for r in aggregates if r['hostname']==doc['hostname'] and r['phase']=='screen']
     vmax=max(r['total_mean_ns_day'] for r in hostrows)
@@ -99,10 +103,10 @@ for row,doc in enumerate(studies):
                     ax.text(i,j,f'{matrix[j,i]:.0f}',ha='center',va='center',fontsize=8,
                             color='white' if matrix[j,i]>.6*vmax else 'black')
         fig.colorbar(im,ax=ax,label='Sum of task rates (ns/day)',shrink=.8)
-fig.suptitle('CPU allocation × concurrency · adaptive screening\nBlank cells were not tested; nominal OpenMP budget ≤24',fontsize=12)
+fig.suptitle('CPU allocation × concurrency · adaptive screening\nBlank cells were not tested; nominal OpenMP budget ≤24 (RTX 5060 ≤16)',fontsize=12)
 fig.savefig(root/'configuration_heatmaps.png',dpi=180);plt.close(fig)
 
-fig,axes=plt.subplots(1,2,figsize=(12,5),layout='constrained')
+fig,axes=plt.subplots(1,len(studies),figsize=(6*len(studies),5),layout='constrained')
 for ax,doc in zip(axes,studies):
     rows=sorted([r for r in aggregates if r['hostname']==doc['hostname'] and r['phase']=='confirm'],
                 key=lambda r:(r['concurrency']!=1,r['variant'],r['concurrency'],r['threads_per_md']))
@@ -140,10 +144,10 @@ date_note = 'Absolute test dates and time zones are withheld; durations and rela
 lines=['# '+public_settings.get('title','GROMACS GPU Concurrency and CPU Allocation Benchmark'),
        '', date_note, '',
        '## Executive findings', '',
-       'This report compares independent RNase simulations on the two existing workstations. `N × T` means N concurrent MD processes, each using one thread-MPI rank and T OpenMP workers. Both studies started from the same scheduled time and then followed separate adaptive schedules.', '']
+       'This report compares independent RNase simulations across workstations. `N × T` means N concurrent MD processes, each using one thread-MPI rank and T OpenMP workers. The original two studies began together. The RTX 5060 extension ran separately.', '']
 winners=[]
 lean_recommendations=[]
-for doc,short in zip(studies,('local','remote')):
+for doc,short in zip(studies,hosts):
     host=doc['hostname'];rs=[r for r in aggregates if r['hostname']==host and r['phase']=='confirm']
     base=next(r for r in rs if r['concurrency']==1 and r['threads_per_md']==1 and r['variant']=='auto')
     single=max([r for r in rs if r['concurrency']==1],key=lambda r:r['total_mean_ns_day'])
@@ -156,7 +160,8 @@ for doc,short in zip(studies,('local','remote')):
         lean=next(r for r in rs if r['mps'] and r['variant']==choice['variant'] and
                   r['concurrency']==choice['concurrency'] and r['threads_per_md']==choice['threads'])
         lean_recommendations.append(lean)
-        lines.append(f"  CPU-saving candidate: **{config(lean)}, {variant_name(lean)}**, {fmt(lean)} ns/day using **{lean['openmp_budget']} nominal OpenMP workers**, retaining **{100*lean['total_mean_ns_day']/winner['total_mean_ns_day']:.1f}%** of the confirmed peak. This candidate was selected within 95% of the screening peak and then independently confirmed.")
+        if lean != winner:
+            lines.append(f"  CPU-saving candidate: **{config(lean)}, {variant_name(lean)}**, {fmt(lean)} ns/day using **{lean['openmp_budget']} nominal OpenMP workers**, retaining **{100*lean['total_mean_ns_day']/winner['total_mean_ns_day']:.1f}%** of the confirmed peak. This candidate was selected within 95% of the screening peak and then independently confirmed.")
 lines += ['', 'The A4000 paths are effectively tied at approximately 929 ns/day with 4 × 2; the tiny difference does not establish that GPU bonded + Graphs is faster. Auto bonded is also a sensible choice. Its 4 × 1 screen reached approximately 933 ns/day with only four nominal workers, but that CPU-saving option did not receive longer confirmation before the requested early stop.', '',
  'These are the best confirmed configurations within the tested search, not an exhaustive global optimum. The full-batch metric includes launch, warm-up and completion-tail effects; the sum of task rates excludes the specified warm-up in each process.', '',
  '## What MPS does', '',
@@ -167,7 +172,8 @@ lines += ['', 'The A4000 paths are effectively tied at approximately 929 ns/day 
  '## Hardware and controlled setup','',
  '| Workstation | CPU topology | GPU |','|---|---|',
  '| `Blackwell-workstation` | Core Ultra 9 285K: 24 cores / 24 logical CPUs; 8 P-cores + 16 E-cores | RTX PRO 6000 Blackwell, approximately 96 GiB |',
- '| `A4000-workstation` | Xeon w5-2455X: 12 physical cores / 24 logical CPUs | RTX A4000, approximately 16 GiB |','',
+ '| `A4000-workstation` | Xeon w5-2455X: 12 physical cores / 24 logical CPUs | RTX A4000, approximately 16 GiB |',
+ *(['| `RTX-5060-workstation` | Ryzen 7 5700X: 8 physical cores / 16 logical CPUs | GeForce RTX 5060, 8151 MiB reported |'] if 'rtx5060' in hosts else []),'',
  '| Platform detail | Blackwell workstation | A4000 workstation |','|---|---|---|',
  '| Operating system | Ubuntu 26.04.1 LTS | Ubuntu 24.04.4 LTS |',
  '| Linux kernel | 7.0.0-43-generic | 7.0.0-43-generic |',
@@ -184,7 +190,8 @@ lines += ['', 'The A4000 paths are effectively tied at approximately 929 ns/day 
  '- Nominal OpenMP budget N×T ≤24; search safety limit 20 processes. MPS/driver helper threads are additional to this nominal worker count.',
  '- Private MPS pipes, default MPS scheduling, no active-thread percentage partition. Only the experiment-owned controller is stopped.',
  '- Screening: 80,000 steps, first 20,000 excluded. Confirmation: 200,000 steps, first 40,000 excluded. The initial plan was three repetitions per selected configuration; actual completed repetition counts are reported in the tables.',
- '- Concurrency expanded through 2, 4, 8 and 12; 16 was added when 12 improved over lower counts by more than 3%; 20 was added if 16 improved by more than 5%. CPU-worker combinations were then explored around each path’s throughput peak.',
+ '- On the original workstations, screening expanded through 2, 4, 8 and 12 jobs, with 16 and 20 added only when throughput continued to improve. CPU-worker combinations were explored around each path’s throughput peak.',
+ *(['- RTX 5060 extension: Ubuntu 26.04.1 LTS, NVIDIA driver 620.73.04, 145 W configured power limit (default) and the same AVX2 / sm_120 GROMACS executable as the RTX PRO 6000. It used a 16-worker CPU budget and a 768 MiB VRAM reserve plus a 600 MiB-per-job screening estimate. Concurrency increased by two jobs at a time and stopped at the first gain of 3% or less from six jobs onward. The runner checked the power limit throughout. Three longer runs confirmed selected settings.'] if 'rtx5060' in hosts else []),
  '- Input copies are benchmark replicas and do not establish independent scientific samples. Earlier experiments are not pooled into these statistics.', '',
  'The CPU/GPU work balance and launch overhead depend on the system and offload settings; moving all work to the GPU is not universally best. [GROMACS performance guide](https://manual.gromacs.org/documentation/2026.1/user-guide/mdrun-performance.html).','',
  '## Metrics','',
@@ -194,7 +201,7 @@ lines += ['', 'The A4000 paths are effectively tied at approximately 929 ns/day 
  'Each process resets its own counters and reports over its own completion interval. These intervals are not a single globally synchronized steady-state window; faster jobs finishing can reduce contention for the remaining jobs. The full-batch metric complements the summed rates and should be considered when planning finite batches.','',
  '### Task-attributed memory', '',
  'Memory is sampled approximately every five seconds for the study-owned GROMACS processes and the private MPS server only. GPU allocation is summed from their NVML process-memory records; RAM is the sum of their proportional set sizes (PSS), which apportions shared pages instead of counting them once per process. Desktop applications and unrelated system occupancy are excluded. GPU figures include the CUDA context and MPS overhead attributable to these jobs. The small MPS control daemon and Python benchmark harness are outside this memory scope.', '',
- 'Memory sampling was requested after screening had started. Missing earlier measurements remain unreported; available confirmation samples are included below. Reported peaks are sampled maxima, not a guarantee of the instantaneous absolute peak. Units are MiB (1024 MiB = 1 GiB).', '',
+ 'The original studies began memory sampling after screening had started. Missing earlier measurements remain unreported; available confirmation samples are included below. The RTX 5060 extension sampled from launch. Reported peaks are sampled maxima, not a guarantee of the instantaneous absolute peak. Units are MiB (1024 MiB = 1 GiB).', '',
  '## Single-trajectory CPU scaling','', '![Single-task CPU scaling](single_task_cpu_scaling.png)','',
  '## Concurrency with one CPU worker per MD','', '![Concurrency scaling](concurrency_scaling.png)','',
  '## CPU allocation and concurrency together','', '![Configuration heatmaps](configuration_heatmaps.png)','',
@@ -238,12 +245,12 @@ for doc in studies:
 for off in [r for r in aggregates if r['phase']=='mps-control']:
     on=next(r for r in aggregates if r['hostname']==off['hostname'] and r['phase']=='screen' and r['variant']==off['variant'] and r['concurrency']==off['concurrency'] and r['threads_per_md']==off['threads_per_md'] and r['mps'])
     lines.append(f"| {off['gpu']} | Matched {config(off)} control: MPS on/off ratio {on['total_mean_ns_day']/off['total_mean_ns_day']:.2f}×. | A large ratio supports GPU process-sharing/scheduling overhead as a material limit without MPS. A near-unity ratio indicates little benefit for this configuration. This control has one run per setting. |")
-if any((data/f'{short}-wallcycles.csv').exists() for short in ('local','remote')):
+if any((data/f'{short}-wallcycles.csv').exists() for short in hosts):
     lines += ['', '### Internal GROMACS timing evidence', '',
         'The following are arithmetic means of the reported per-process timing percentages across the indicated confirmation batches. They describe GROMACS host-side cycle accounting, not GPU hardware utilization or PCIe bandwidth. The overlapping PME breakdown is excluded.', '',
         '| GPU | Configuration | Force % | Neighbor search % | Wait GPU state copy % | MD Graph % |',
         '|---|---|---:|---:|---:|---:|']
-    for doc,short in zip(studies,('local','remote')):
+    for doc,short in zip(studies,hosts):
         path=data/f'{short}-wallcycles.csv'
         if not path.exists():continue
         with path.open() as f:timing=list(csv.DictReader(f))
@@ -276,7 +283,7 @@ lines += ['', 'Task-attributed VRAM and RAM peaks describe allocation, not bandw
 for r in sorted([x for x in aggregates if x['phase']=='screen'],key=lambda x:(x['hostname'],x['variant'],x['concurrency'],x['threads_per_md'])):
     lines.append(f"| {r['gpu']} | {variant_name(r)} | {config(r)} | {r['openmp_budget']} | {'on' if r['mps'] else 'off'} | {r['total_mean_ns_day']:.1f} | {r['batch_mean_ns_day']:.1f} |")
 lines += ['', '## Validation','']
-for doc,short in zip(studies,('local','remote')):
+for doc,short in zip(studies,hosts):
     if doc.get('stopping_reason'):
         lines.append(f"- **{labels[doc['hostname']]} stopping rule:** {doc['stopping_reason']} All scheduled screening was already complete. Redundant remaining confirmations, the MPS-off control and the extra CPU-saving follow-up were cancelled. Completed batches were retained; the active batch finished normally before shutdown. Single-run confirmations have no estimated standard deviation.")
     auditfile=data/f'{short}-audit.json'
@@ -294,9 +301,9 @@ for doc,short in zip(studies,('local','remote')):
 lines += ['', 'The audit checks normal completion, zero exit status, positive finite rates matching raw logs, requested OpenMP count, timing reset, graph execution where requested, MPS client count, worker budget and absence of NaN/fatal/LINCS warnings. These checks validate benchmark execution; they do not establish physical equilibration or production scientific convergence.', '',
  '## Reproducibility files','',
  '- `configuration_summary.csv` / `.json`: all grouped measurements.',
- '- `local-study.json` and `remote-study.json`: per-task rates, command lines, timing and MPS client validation.',
- '- `extended_benchmark.py`: bounded adaptive runner, including screening, confirmations and matched controls.',
- '- `local-task-memory.csv` / `remote-task-memory.csv`: task-attributed GPU and PSS memory samples.',
+ '- `data/local-study.json`, `data/remote-study.json` and `data/rtx5060-study.json`: per-task rates, command lines, timing and MPS client validation.',
+ '- `scripts/extended_benchmark.py` and `scripts/benchmark_5060.py`: bounded adaptive runners, including screening, confirmations and matched controls.',
+ '- `data/local-task-memory.csv`, `data/remote-task-memory.csv` and `data/rtx5060-task-memory.csv`: task-attributed GPU and PSS memory samples.',
  '- Per-task rates, timings and command lines: retained in the study JSON. Extracted internal timing rows: `local-wallcycles.csv` / `remote-wallcycles.csv`.',
  '- Original MD input copies, energy/trajectory/checkpoint files and runtime logs were deleted at the user’s request after extraction and successful raw-log audits. The audit records are retained; the original logs are no longer distributed.',
  '- `analyze_extended.py`: this report and figure generator.',

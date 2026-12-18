@@ -1,6 +1,6 @@
 {
-  "title": "GROMACS 2026.1 GPU Concurrency Benchmark: RTX PRO 6000 Blackwell vs RTX A4000",
-  "description": "Measured 24,040-atom RNase GROMACS benchmarks: NVIDIA MPS, CUDA Graphs, concurrency and CPU threads on RTX PRO 6000 Blackwell and RTX A4000. Data and reproducible scripts.",
+  "title": "GROMACS 2026.1 GPU Concurrency Benchmark: RTX PRO 6000, RTX A4000 and RTX 5060",
+  "description": "Measured 24,040-atom RNase GROMACS benchmarks on RTX PRO 6000 Blackwell, RTX A4000 and RTX 5060 8GB: CUDA MPS, CUDA Graphs, concurrency and CPU threads.",
   "repository_name": "gromacs-gpu-concurrency-benchmarks",
   "topics": [
     "gromacs",
@@ -13,11 +13,12 @@
     "rtx-a4000",
     "openmp",
     "high-performance-computing",
-    "benchmarking"
+    "benchmarking",
+    "rtx-5060"
   ],
   "withhold_absolute_test_times": true,
-  "repository_url": "",
-  "site_url": "",
+  "repository_url": "https://github.com/Erus-Ch/gromacs-gpu-concurrency-benchmarks",
+  "site_url": "https://erus-ch.github.io/gromacs-gpu-concurrency-benchmarks/",
   "citation_doi": "",
   "public_author": ""
 }

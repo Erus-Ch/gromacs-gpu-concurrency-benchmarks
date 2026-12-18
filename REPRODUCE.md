@@ -110,3 +110,15 @@ python3 -m venv .venv
 The retained `data/local-audit.json` and `data/remote-audit.json` describe successful checks completed before cleanup. To audit a new execution, use `scripts/audit_extended.py --study NEW_RESULTS/study.json --raw NEW_RESULTS --output new-audit.json` against its newly generated logs.
 
 The local CUDA toolkit needed the four declaration-only compatibility edits shown in `cuda-glibc-compatibility.patch`. This file documents the tested build; it is not a general instruction to patch other CUDA versions or distributions.
+
+
+## RTX 5060 8GB extension
+
+Use the same RNase TPR and a CUDA-enabled GROMACS 2026.1 build with support for the target GPU. The RTX 5060 build targets sm_120 and uses a 16-worker nominal OpenMP budget. Run on an otherwise available GPU. The script uses a private CUDA MPS server and stops only its own server.
+
+```sh
+. "$HOME/.config/gromacs-cuda/env.sh"
+python3 scripts/benchmark_5060.py --gmx "$GMX" --tpr /path/to/topol.tpr --root /path/to/results --hostname RTX-5060-workstation --power-limit-w 145
+```
+
+The study checkpoints completed cases in `study.json`. A case with an incomplete output directory requires inspection before resuming. The screening search stops when throughput plateaus or the VRAM headroom estimate is reached. Three interleaved confirmations are followed by a matched no-MPS control. To reproduce elsewhere, adapt the environment path and hardware limits to the target machine.

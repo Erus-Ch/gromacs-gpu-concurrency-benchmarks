@@ -10,6 +10,7 @@ import re
 import statistics as st
 from urllib.parse import urlparse
 import zipfile
+from render_landing import path_label, render_landing, rtx5060_results
 
 p=argparse.ArgumentParser()
 p.add_argument('root',nargs='?',default='.')
@@ -33,25 +34,35 @@ blackwell=get('RTX PRO 6000 Blackwell',8,3,'gpu-graphs')
 lean=get('RTX PRO 6000 Blackwell',12,1,'gpu-graphs')
 a4000=get('RTX A4000',4,2,'gpu-graphs')
 single=get('RTX PRO 6000 Blackwell',1,4,'gpu-graphs')
-studies=[json.loads((root/'data'/f'{h}-study.json').read_text()) for h in ('local','remote')]
+hosts = ['local', 'remote']
+extension = rtx5060_results(rows)
+if extension:
+    hosts.append('rtx5060')
+studies=[json.loads((root/'data'/f'{h}-study.json').read_text()) for h in hosts]
 case_count=sum(len(s['records']) for s in studies)
 process_count=sum(r['concurrency'] for s in studies for r in s['records'])
 title=settings['title'];description=settings['description']
 repo=settings.get('repository_url','');site=settings.get('site_url','')
 lines=[f'# {title}','','**Measured RNase cubic performance · 24,040 atoms · GROMACS 2026.1 · CUDA MPS · CPU-thread allocation**','',
- 'This benchmark measures total throughput from independent molecular dynamics simulations sharing one NVIDIA GPU. It compares two complete workstations: RTX PRO 6000 Blackwell with Core Ultra 9 285K, and RTX A4000 with Xeon w5-2455X. It explores NVIDIA CUDA Multi-Process Service (MPS), a combined GPU-bonded/CUDA-Graphs path, concurrency and OpenMP workers per simulation.', '',
+ 'This benchmark measures total throughput from independent molecular dynamics simulations sharing one NVIDIA GPU. It covers RTX PRO 6000 Blackwell with Core Ultra 9 285K and RTX A4000 with Xeon w5-2455X'+(', plus RTX 5060 8GB with Ryzen 7 5700X' if extension else '')+'. It varies NVIDIA CUDA Multi-Process Service (MPS), the GPU-bonded/CUDA-Graphs execution path, concurrency and OpenMP workers per simulation.', '',
  f'**{case_count} completed batches and {process_count} successful MD processes.** Selected settings received longer confirmation runs; all completed logs passed the execution audit before the requested MD-file cleanup.', '',
  '## Measured results at a glance', '',
- '`N × T` means N independent MD jobs, each with one thread-MPI rank and T OpenMP workers. All three rows below use MPS and GPU bonded + CUDA Graphs.', '',
- '| GPU / choice | N × T | Nominal CPU workers | Aggregate ns/day, mean ± sample SD | Batches | Full-batch ns/day | Task GPU peak MiB | Task RAM PSS peak MiB |',
- '|---|---:|---:|---:|---:|---:|---:|---:|']
-for label,r in [('RTX PRO 6000 Blackwell / highest confirmed mean',blackwell),('RTX PRO 6000 Blackwell / fewer CPU workers',lean),('RTX A4000 / confirmed plateau',a4000)]:
+ '`N × T` means N independent MD jobs, each with one thread-MPI rank and T OpenMP workers. All rows below use MPS.', '',
+ '| GPU / choice | N × T | Nominal CPU workers | Execution path | Aggregate ns/day, mean ± sample SD | Batches | Full-batch ns/day | Task GPU peak MiB | Task RAM PSS peak MiB |',
+ '|---|---:|---:|---|---:|---:|---:|---:|---:|']
+choices = [('RTX PRO 6000 Blackwell / highest confirmed mean',blackwell),('RTX PRO 6000 Blackwell / fewer CPU workers',lean),('RTX A4000 / confirmed plateau',a4000)]
+if extension:
+    best, fastest = extension
+    choices.append(('RTX 5060 8GB / highest confirmed mean', best))
+for label,r in choices:
     sd=f"{r['total_sd_ns_day']:.3f}" if 0<r['total_sd_ns_day']<.05 else f"{r['total_sd_ns_day']:.1f}"
-    lines.append(f"| {label} | {r['concurrency']} × {r['threads_per_md']} | {r['openmp_budget']} | {r['total_mean_ns_day']:.1f} ± {sd} | {r['repeats']} | {r['batch_mean_ns_day']:.1f} | {r['sampled_task_gpu_peak_mib']:.0f} | {r['sampled_task_ram_pss_peak_mib']:.1f} |")
+    lines.append(f"| {label} | {r['concurrency']} × {r['threads_per_md']} | {r['openmp_budget']} | {path_label(r)} | {r['total_mean_ns_day']:.1f} ± {sd} | {r['repeats']} | {r['batch_mean_ns_day']:.1f} | {r['sampled_task_gpu_peak_mib']:.0f} | {r['sampled_task_ram_pss_peak_mib']:.1f} |")
 lines += ['',
  f"- Blackwell 8 × 3 delivered **{blackwell['total_mean_ns_day']/single['total_mean_ns_day']:.2f}×** the fastest confirmed single-MD setting on that workstation. This gain combines concurrency, MPS and the chosen execution path; it is not an isolated MPS-only speedup.",
  f"- Blackwell 12 × 1 retained **{100*lean['total_mean_ns_day']/blackwell['total_mean_ns_day']:.1f}%** of that mean throughput with half the nominal OpenMP workers, with greater observed batch variability.",
- '- On A4000, auto bonded and GPU bonded + Graphs were effectively tied near 929 ns/day at 4 × 2. The 4 × 1 auto-bonded screen was already near the plateau, but did not receive longer confirmation before the requested early stop.', '',
+ '- On A4000, auto bonded and GPU bonded + Graphs were effectively tied near 929 ns/day at 4 × 2. The 4 × 1 auto-bonded screen was already near the plateau, but did not receive longer confirmation before the requested early stop.',
+ *([f"- RTX 5060 used {best['concurrency']} × {best['threads_per_md']} for its highest confirmed MPS mean. It delivered **{best['total_mean_ns_day']/fastest['total_mean_ns_day']:.2f}×** the fastest confirmed single-job setting on that workstation."] if extension else []),'',
+ *([f"- RTX 5060 4 × 1 retained **{100*next(r for r in confirmed if r['gpu']=='RTX 5060 8GB' and r['variant']=='auto' and r['concurrency']==4 and r['threads_per_md']==1)['total_mean_ns_day']/best['total_mean_ns_day']:.1f}%** of the highest confirmed mean using four nominal workers. The configured GPU power limit was 145 W."] if extension else []),
  'The aggregate metric sums each process’s post-warm-up rate. Full-batch throughput includes startup, warm-up and completion-tail effects. Cross-workstation differences include CPU and build differences; they are not a GPU-only hardware comparison. These short performance runs do not establish scientific equilibration.', '',
  '![Repeated measurements of GROMACS GPU throughput](confirmed_throughput.png)', '',
  '## Questions this dataset helps answer', '',
@@ -70,6 +81,7 @@ lines += ['',
  '- [Extracted per-task Blackwell data](data/local-study.json) and [A4000 data](data/remote-study.json)',
  '- [Blackwell task-memory samples](data/local-task-memory.csv) and [A4000 task-memory samples](data/remote-task-memory.csv)',
  '- [Blackwell audit record](data/local-audit.json) and [A4000 audit record](data/remote-audit.json)',
+ *(['- RTX 5060 [per-task data](data/rtx5060-study.json), [task memory](data/rtx5060-task-memory.csv) and [audit record](data/rtx5060-audit.json)'] if extension else []),
  '- [Privacy and checksum notes](PUBLICATION_NOTES.md)',
  '- [Reuse and licensing guidance](LICENSE_GUIDANCE.md)', '',
  'Upstream input: [Páll, supplementary GROMACS benchmark dataset, DOI 10.5281/zenodo.3893789](https://zenodo.org/records/3893789). The exact input hash and build details are in the report. Original MD input copies, energies, trajectories, checkpoints and runtime logs were deleted after result extraction and successful audit, at the owner’s request. Extracted rates, command lines, timings and audit records remain available.', '',
@@ -91,7 +103,6 @@ if (root/'REPRODUCE.md').exists():
     (root/'REPRODUCE.md').write_text(reproduction)
 if site:
     (root/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>'+html.escape(site)+'</loc></url></urlset>\n')
-from render_landing import render_landing
 document=render_landing(settings,rows)
 (root/'index.html').write_text(document)
 (root/'.nojekyll').write_text('')

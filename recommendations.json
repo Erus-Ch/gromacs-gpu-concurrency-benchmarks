@@ -41,6 +41,27 @@
       "throughput_per_openmp_worker": 116.1564375,
       "sampled_task_gpu_peak_mib": 774.0,
       "sampled_task_ram_pss_peak_mib": 515.475
+    },
+    {
+      "hostname": "RTX-5060-workstation",
+      "gpu": "RTX 5060 8GB",
+      "phase": "confirm",
+      "variant": "auto",
+      "concurrency": 4,
+      "threads_per_md": 4,
+      "openmp_budget": 16,
+      "mps": true,
+      "repeats": 3,
+      "total_mean_ns_day": 1251.7636666666667,
+      "total_sd_ns_day": 2.3622523856126767,
+      "total_min_ns_day": 1250.103,
+      "total_max_ns_day": 1254.4679999999998,
+      "per_md_mean_ns_day": 312.9409166666667,
+      "batch_mean_ns_day": 1218.6420815620859,
+      "wall_mean_s": 113.4379,
+      "throughput_per_openmp_worker": 78.23522916666667,
+      "sampled_task_gpu_peak_mib": 596.0,
+      "sampled_task_ram_pss_peak_mib": 568.533
     }
   ],
   "cpu_saving": [
@@ -64,6 +85,27 @@
       "throughput_per_openmp_worker": 379.6703333333333,
       "sampled_task_gpu_peak_mib": 7012.0,
       "sampled_task_ram_pss_peak_mib": 1340.63
+    },
+    {
+      "hostname": "RTX-5060-workstation",
+      "gpu": "RTX 5060 8GB",
+      "phase": "confirm",
+      "variant": "auto",
+      "concurrency": 4,
+      "threads_per_md": 1,
+      "openmp_budget": 4,
+      "mps": true,
+      "repeats": 3,
+      "total_mean_ns_day": 1225.4323333333334,
+      "total_sd_ns_day": 2.8674295690275087,
+      "total_min_ns_day": 1222.241,
+      "total_max_ns_day": 1227.792,
+      "per_md_mean_ns_day": 306.35808333333335,
+      "batch_mean_ns_day": 1197.8949130266249,
+      "wall_mean_s": 115.40296666666667,
+      "throughput_per_openmp_worker": 306.35808333333335,
+      "sampled_task_gpu_peak_mib": 596.0,
+      "sampled_task_ram_pss_peak_mib": 544.205
     }
   ]
 }

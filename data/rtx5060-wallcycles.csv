@@ -1,0 +1,1005 @@
+hostname,case,run,phase,variant,concurrency,threads,mps,replicate,activity,wall_s,giga_cycles,reported_percent,calls
+RTX-5060-workstation,screen-auto-1x1-mps0-r1,run01,screen,auto,1,1,False,1,Neighbor search,2.957,10.035,16.8,601
+RTX-5060-workstation,screen-auto-1x1-mps0-r1,run01,screen,auto,1,1,False,1,Launch PP GPU ops.,1.353,4.592,7.7,119401
+RTX-5060-workstation,screen-auto-1x1-mps0-r1,run01,screen,auto,1,1,False,1,Force,8.923,30.282,50.8,60001
+RTX-5060-workstation,screen-auto-1x1-mps0-r1,run01,screen,auto,1,1,False,1,PME GPU mesh,1.249,4.238,7.1,60001
+RTX-5060-workstation,screen-auto-1x1-mps0-r1,run01,screen,auto,1,1,False,1,Wait GPU NB local,0.004,0.014,0.0,60001
+RTX-5060-workstation,screen-auto-1x1-mps0-r1,run01,screen,auto,1,1,False,1,Wait GPU state copy,1.877,6.371,10.7,133205
+RTX-5060-workstation,screen-auto-1x1-mps0-r1,run01,screen,auto,1,1,False,1,NB X/F buffer ops.,0.058,0.197,0.3,601
+RTX-5060-workstation,screen-auto-1x1-mps0-r1,run01,screen,auto,1,1,False,1,Kinetic energy,0.951,3.228,5.4,12001
+RTX-5060-workstation,screen-auto-1x2-mps0-r1,run01,screen,auto,1,2,False,1,Neighbor search,1.566,10.631,12.7,601
+RTX-5060-workstation,screen-auto-1x2-mps0-r1,run01,screen,auto,1,2,False,1,Launch PP GPU ops.,1.314,8.917,10.7,119401
+RTX-5060-workstation,screen-auto-1x2-mps0-r1,run01,screen,auto,1,2,False,1,Force,4.694,31.862,38.2,60001
+RTX-5060-workstation,screen-auto-1x2-mps0-r1,run01,screen,auto,1,2,False,1,PME GPU mesh,1.24,8.414,10.1,60001
+RTX-5060-workstation,screen-auto-1x2-mps0-r1,run01,screen,auto,1,2,False,1,Wait GPU NB local,0.004,0.024,0.0,60001
+RTX-5060-workstation,screen-auto-1x2-mps0-r1,run01,screen,auto,1,2,False,1,Wait GPU state copy,2.793,18.959,22.7,133205
+RTX-5060-workstation,screen-auto-1x2-mps0-r1,run01,screen,auto,1,2,False,1,NB X/F buffer ops.,0.03,0.205,0.2,601
+RTX-5060-workstation,screen-auto-1x2-mps0-r1,run01,screen,auto,1,2,False,1,Kinetic energy,0.485,3.291,3.9,12001
+RTX-5060-workstation,screen-auto-1x4-mps0-r1,run01,screen,auto,1,4,False,1,Neighbor search,0.848,11.51,7.5,601
+RTX-5060-workstation,screen-auto-1x4-mps0-r1,run01,screen,auto,1,4,False,1,Launch PP GPU ops.,1.335,18.116,11.8,119401
+RTX-5060-workstation,screen-auto-1x4-mps0-r1,run01,screen,auto,1,4,False,1,Force,2.499,33.927,22.1,60001
+RTX-5060-workstation,screen-auto-1x4-mps0-r1,run01,screen,auto,1,4,False,1,PME GPU mesh,1.239,16.821,10.9,60001
+RTX-5060-workstation,screen-auto-1x4-mps0-r1,run01,screen,auto,1,4,False,1,Wait GPU NB local,0.092,1.253,0.8,60001
+RTX-5060-workstation,screen-auto-1x4-mps0-r1,run01,screen,auto,1,4,False,1,Wait GPU state copy,4.897,66.479,43.2,133205
+RTX-5060-workstation,screen-auto-1x4-mps0-r1,run01,screen,auto,1,4,False,1,NB X/F buffer ops.,0.016,0.221,0.1,601
+RTX-5060-workstation,screen-auto-1x4-mps0-r1,run01,screen,auto,1,4,False,1,Kinetic energy,0.252,3.415,2.2,12001
+RTX-5060-workstation,screen-auto-1x8-mps0-r1,run01,screen,auto,1,8,False,1,Neighbor search,0.496,13.461,4.6,601
+RTX-5060-workstation,screen-auto-1x8-mps0-r1,run01,screen,auto,1,8,False,1,Launch PP GPU ops.,1.306,35.452,12.0,119401
+RTX-5060-workstation,screen-auto-1x8-mps0-r1,run01,screen,auto,1,8,False,1,Force,1.488,40.394,13.7,60001
+RTX-5060-workstation,screen-auto-1x8-mps0-r1,run01,screen,auto,1,8,False,1,PME GPU mesh,1.245,33.803,11.5,60001
+RTX-5060-workstation,screen-auto-1x8-mps0-r1,run01,screen,auto,1,8,False,1,Wait GPU NB local,0.125,3.404,1.2,60001
+RTX-5060-workstation,screen-auto-1x8-mps0-r1,run01,screen,auto,1,8,False,1,Wait GPU state copy,5.889,159.871,54.3,133205
+RTX-5060-workstation,screen-auto-1x8-mps0-r1,run01,screen,auto,1,8,False,1,NB X/F buffer ops.,0.01,0.276,0.1,601
+RTX-5060-workstation,screen-auto-1x8-mps0-r1,run01,screen,auto,1,8,False,1,Kinetic energy,0.141,3.818,1.3,12001
+RTX-5060-workstation,screen-gpu-graphs-1x1-mps0-r1,run01,screen,gpu-graphs,1,1,False,1,Neighbor search,2.96,10.044,20.6,601
+RTX-5060-workstation,screen-gpu-graphs-1x1-mps0-r1,run01,screen,gpu-graphs,1,1,False,1,Launch PP GPU ops.,0.449,1.523,3.1,37801
+RTX-5060-workstation,screen-gpu-graphs-1x1-mps0-r1,run01,screen,gpu-graphs,1,1,False,1,Force,0.009,0.031,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-1x1-mps0-r1,run01,screen,gpu-graphs,1,1,False,1,PME GPU mesh,0.455,1.543,3.2,19201
+RTX-5060-workstation,screen-gpu-graphs-1x1-mps0-r1,run01,screen,gpu-graphs,1,1,False,1,Wait Bonded GPU,0.0,0.001,0.0,601
+RTX-5060-workstation,screen-gpu-graphs-1x1-mps0-r1,run01,screen,gpu-graphs,1,1,False,1,Wait GPU NB local,0.158,0.538,1.1,19201
+RTX-5060-workstation,screen-gpu-graphs-1x1-mps0-r1,run01,screen,gpu-graphs,1,1,False,1,Wait GPU state copy,8.877,30.124,61.9,14405
+RTX-5060-workstation,screen-gpu-graphs-1x1-mps0-r1,run01,screen,gpu-graphs,1,1,False,1,NB X/F buffer ops.,0.058,0.196,0.4,601
+RTX-5060-workstation,screen-gpu-graphs-1x1-mps0-r1,run01,screen,gpu-graphs,1,1,False,1,Kinetic energy,0.955,3.24,6.7,12001
+RTX-5060-workstation,screen-gpu-graphs-1x1-mps0-r1,run01,screen,gpu-graphs,1,1,False,1,MD Graph,0.26,0.884,1.8,44400
+RTX-5060-workstation,screen-gpu-graphs-1x2-mps0-r1,run01,screen,gpu-graphs,1,2,False,1,Neighbor search,1.577,10.706,12.7,601
+RTX-5060-workstation,screen-gpu-graphs-1x2-mps0-r1,run01,screen,gpu-graphs,1,2,False,1,Launch PP GPU ops.,0.443,3.01,3.6,37801
+RTX-5060-workstation,screen-gpu-graphs-1x2-mps0-r1,run01,screen,gpu-graphs,1,2,False,1,Force,0.01,0.065,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-1x2-mps0-r1,run01,screen,gpu-graphs,1,2,False,1,PME GPU mesh,0.452,3.071,3.6,19201
+RTX-5060-workstation,screen-gpu-graphs-1x2-mps0-r1,run01,screen,gpu-graphs,1,2,False,1,Wait Bonded GPU,0.0,0.002,0.0,601
+RTX-5060-workstation,screen-gpu-graphs-1x2-mps0-r1,run01,screen,gpu-graphs,1,2,False,1,Wait GPU NB local,0.162,1.097,1.3,19201
+RTX-5060-workstation,screen-gpu-graphs-1x2-mps0-r1,run01,screen,gpu-graphs,1,2,False,1,Wait GPU state copy,8.901,60.412,71.6,14405
+RTX-5060-workstation,screen-gpu-graphs-1x2-mps0-r1,run01,screen,gpu-graphs,1,2,False,1,NB X/F buffer ops.,0.03,0.206,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-1x2-mps0-r1,run01,screen,gpu-graphs,1,2,False,1,Kinetic energy,0.487,3.304,3.9,12001
+RTX-5060-workstation,screen-gpu-graphs-1x2-mps0-r1,run01,screen,gpu-graphs,1,2,False,1,MD Graph,0.259,1.758,2.1,44400
+RTX-5060-workstation,screen-gpu-graphs-1x4-mps0-r1,run01,screen,gpu-graphs,1,4,False,1,Neighbor search,0.86,11.671,7.5,601
+RTX-5060-workstation,screen-gpu-graphs-1x4-mps0-r1,run01,screen,gpu-graphs,1,4,False,1,Launch PP GPU ops.,0.448,6.079,3.9,37801
+RTX-5060-workstation,screen-gpu-graphs-1x4-mps0-r1,run01,screen,gpu-graphs,1,4,False,1,Force,0.01,0.133,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-1x4-mps0-r1,run01,screen,gpu-graphs,1,4,False,1,PME GPU mesh,0.449,6.089,3.9,19201
+RTX-5060-workstation,screen-gpu-graphs-1x4-mps0-r1,run01,screen,gpu-graphs,1,4,False,1,Wait Bonded GPU,0.001,0.012,0.0,601
+RTX-5060-workstation,screen-gpu-graphs-1x4-mps0-r1,run01,screen,gpu-graphs,1,4,False,1,Wait GPU NB local,0.165,2.242,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-1x4-mps0-r1,run01,screen,gpu-graphs,1,4,False,1,Wait GPU state copy,8.97,121.761,78.0,14405
+RTX-5060-workstation,screen-gpu-graphs-1x4-mps0-r1,run01,screen,gpu-graphs,1,4,False,1,NB X/F buffer ops.,0.017,0.227,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-1x4-mps0-r1,run01,screen,gpu-graphs,1,4,False,1,Kinetic energy,0.237,3.224,2.1,12001
+RTX-5060-workstation,screen-gpu-graphs-1x4-mps0-r1,run01,screen,gpu-graphs,1,4,False,1,MD Graph,0.258,3.498,2.2,44400
+RTX-5060-workstation,screen-gpu-graphs-1x8-mps0-r1,run01,screen,gpu-graphs,1,8,False,1,Neighbor search,0.502,13.626,4.6,601
+RTX-5060-workstation,screen-gpu-graphs-1x8-mps0-r1,run01,screen,gpu-graphs,1,8,False,1,Launch PP GPU ops.,0.437,11.858,4.0,37801
+RTX-5060-workstation,screen-gpu-graphs-1x8-mps0-r1,run01,screen,gpu-graphs,1,8,False,1,Force,0.009,0.244,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-1x8-mps0-r1,run01,screen,gpu-graphs,1,8,False,1,PME GPU mesh,0.443,12.036,4.0,19201
+RTX-5060-workstation,screen-gpu-graphs-1x8-mps0-r1,run01,screen,gpu-graphs,1,8,False,1,Wait Bonded GPU,0.0,0.008,0.0,601
+RTX-5060-workstation,screen-gpu-graphs-1x8-mps0-r1,run01,screen,gpu-graphs,1,8,False,1,Wait GPU NB local,0.164,4.445,1.5,19201
+RTX-5060-workstation,screen-gpu-graphs-1x8-mps0-r1,run01,screen,gpu-graphs,1,8,False,1,Wait GPU state copy,8.955,243.124,81.5,14405
+RTX-5060-workstation,screen-gpu-graphs-1x8-mps0-r1,run01,screen,gpu-graphs,1,8,False,1,NB X/F buffer ops.,0.011,0.29,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-1x8-mps0-r1,run01,screen,gpu-graphs,1,8,False,1,Kinetic energy,0.133,3.603,1.2,12001
+RTX-5060-workstation,screen-gpu-graphs-1x8-mps0-r1,run01,screen,gpu-graphs,1,8,False,1,MD Graph,0.257,6.981,2.3,44400
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run01,screen,auto,2,1,True,1,Neighbor search,2.954,10.024,13.6,601
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run01,screen,auto,2,1,True,1,Launch PP GPU ops.,1.394,4.73,6.4,119401
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run01,screen,auto,2,1,True,1,Force,8.935,30.323,41.1,60001
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run01,screen,auto,2,1,True,1,PME GPU mesh,1.265,4.293,5.8,60001
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run01,screen,auto,2,1,True,1,Wait GPU NB local,0.004,0.014,0.0,60001
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run01,screen,auto,2,1,True,1,Wait GPU state copy,5.959,20.223,27.4,133205
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run01,screen,auto,2,1,True,1,NB X/F buffer ops.,0.059,0.2,0.3,601
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run01,screen,auto,2,1,True,1,Kinetic energy,0.952,3.232,4.4,12001
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run02,screen,auto,2,1,True,1,Neighbor search,2.949,10.008,13.6,601
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run02,screen,auto,2,1,True,1,Launch PP GPU ops.,1.39,4.717,6.4,119401
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run02,screen,auto,2,1,True,1,Force,8.981,30.48,41.3,60001
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run02,screen,auto,2,1,True,1,PME GPU mesh,1.273,4.321,5.9,60001
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run02,screen,auto,2,1,True,1,Wait GPU NB local,0.005,0.017,0.0,60001
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run02,screen,auto,2,1,True,1,Wait GPU state copy,5.972,20.268,27.5,133205
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run02,screen,auto,2,1,True,1,NB X/F buffer ops.,0.057,0.195,0.3,601
+RTX-5060-workstation,screen-auto-2x1-mps1-r1,run02,screen,auto,2,1,True,1,Kinetic energy,0.89,3.019,4.1,12001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run01,screen,auto,4,1,True,1,Neighbor search,2.99,10.145,8.9,601
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run01,screen,auto,4,1,True,1,Launch PP GPU ops.,1.494,5.071,4.4,119401
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run01,screen,auto,4,1,True,1,Force,9.04,30.68,26.9,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run01,screen,auto,4,1,True,1,PME GPU mesh,1.288,4.371,3.8,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run01,screen,auto,4,1,True,1,Wait GPU NB local,0.094,0.32,0.3,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run01,screen,auto,4,1,True,1,Wait GPU state copy,17.54,59.523,52.2,133205
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run01,screen,auto,4,1,True,1,NB X/F buffer ops.,0.058,0.198,0.2,601
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run01,screen,auto,4,1,True,1,Kinetic energy,0.898,3.046,2.7,12001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run02,screen,auto,4,1,True,1,Neighbor search,2.997,10.172,8.9,601
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run02,screen,auto,4,1,True,1,Launch PP GPU ops.,1.486,5.042,4.4,119401
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run02,screen,auto,4,1,True,1,Force,9.044,30.693,27.0,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run02,screen,auto,4,1,True,1,PME GPU mesh,1.296,4.397,3.9,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run02,screen,auto,4,1,True,1,Wait GPU NB local,0.096,0.326,0.3,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run02,screen,auto,4,1,True,1,Wait GPU state copy,17.38,58.979,51.8,133205
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run02,screen,auto,4,1,True,1,NB X/F buffer ops.,0.057,0.195,0.2,601
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run02,screen,auto,4,1,True,1,Kinetic energy,0.959,3.255,2.9,12001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run03,screen,auto,4,1,True,1,Neighbor search,3.01,10.215,8.9,601
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run03,screen,auto,4,1,True,1,Launch PP GPU ops.,1.485,5.041,4.4,119401
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run03,screen,auto,4,1,True,1,Force,9.051,30.717,26.9,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run03,screen,auto,4,1,True,1,PME GPU mesh,1.293,4.389,3.8,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run03,screen,auto,4,1,True,1,Wait GPU NB local,0.111,0.375,0.3,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run03,screen,auto,4,1,True,1,Wait GPU state copy,17.495,59.372,52.0,133205
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run03,screen,auto,4,1,True,1,NB X/F buffer ops.,0.058,0.196,0.2,601
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run03,screen,auto,4,1,True,1,Kinetic energy,0.896,3.04,2.7,12001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run04,screen,auto,4,1,True,1,Neighbor search,3.009,10.213,8.9,601
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run04,screen,auto,4,1,True,1,Launch PP GPU ops.,1.489,5.054,4.4,119401
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run04,screen,auto,4,1,True,1,Force,9.053,30.724,26.9,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run04,screen,auto,4,1,True,1,PME GPU mesh,1.291,4.38,3.8,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run04,screen,auto,4,1,True,1,Wait GPU NB local,0.104,0.354,0.3,60001
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run04,screen,auto,4,1,True,1,Wait GPU state copy,17.509,59.42,52.0,133205
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run04,screen,auto,4,1,True,1,NB X/F buffer ops.,0.06,0.203,0.2,601
+RTX-5060-workstation,screen-auto-4x1-mps1-r1,run04,screen,auto,4,1,True,1,Kinetic energy,0.899,3.053,2.7,12001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run01,screen,auto,6,1,True,1,Neighbor search,3.13,10.621,6.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run01,screen,auto,6,1,True,1,Launch PP GPU ops.,1.587,5.387,3.1,119401
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run01,screen,auto,6,1,True,1,Force,9.297,31.551,18.1,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run01,screen,auto,6,1,True,1,PME GPU mesh,1.324,4.491,2.6,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run01,screen,auto,6,1,True,1,Wait GPU NB local,0.403,1.368,0.8,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run01,screen,auto,6,1,True,1,Wait GPU state copy,34.354,116.583,66.9,133205
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run01,screen,auto,6,1,True,1,NB X/F buffer ops.,0.06,0.203,0.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run01,screen,auto,6,1,True,1,Kinetic energy,0.989,3.356,1.9,12001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run02,screen,auto,6,1,True,1,Neighbor search,3.147,10.678,6.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run02,screen,auto,6,1,True,1,Launch PP GPU ops.,1.594,5.409,3.1,119401
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run02,screen,auto,6,1,True,1,Force,9.309,31.592,18.1,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run02,screen,auto,6,1,True,1,PME GPU mesh,1.334,4.526,2.6,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run02,screen,auto,6,1,True,1,Wait GPU NB local,0.375,1.273,0.7,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run02,screen,auto,6,1,True,1,Wait GPU state copy,34.31,116.436,66.8,133205
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run02,screen,auto,6,1,True,1,NB X/F buffer ops.,0.06,0.204,0.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run02,screen,auto,6,1,True,1,Kinetic energy,0.986,3.348,1.9,12001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run03,screen,auto,6,1,True,1,Neighbor search,3.162,10.729,6.2,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run03,screen,auto,6,1,True,1,Launch PP GPU ops.,1.602,5.436,3.1,119401
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run03,screen,auto,6,1,True,1,Force,9.313,31.604,18.1,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run03,screen,auto,6,1,True,1,PME GPU mesh,1.33,4.512,2.6,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run03,screen,auto,6,1,True,1,Wait GPU NB local,0.355,1.205,0.7,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run03,screen,auto,6,1,True,1,Wait GPU state copy,34.279,116.33,66.8,133205
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run03,screen,auto,6,1,True,1,NB X/F buffer ops.,0.06,0.202,0.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run03,screen,auto,6,1,True,1,Kinetic energy,0.987,3.349,1.9,12001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run04,screen,auto,6,1,True,1,Neighbor search,3.141,10.661,6.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run04,screen,auto,6,1,True,1,Launch PP GPU ops.,1.584,5.374,3.1,119401
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run04,screen,auto,6,1,True,1,Force,9.301,31.563,18.1,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run04,screen,auto,6,1,True,1,PME GPU mesh,1.322,4.487,2.6,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run04,screen,auto,6,1,True,1,Wait GPU NB local,0.37,1.255,0.7,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run04,screen,auto,6,1,True,1,Wait GPU state copy,34.287,116.358,66.8,133205
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run04,screen,auto,6,1,True,1,NB X/F buffer ops.,0.06,0.204,0.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run04,screen,auto,6,1,True,1,Kinetic energy,0.989,3.355,1.9,12001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run05,screen,auto,6,1,True,1,Neighbor search,3.124,10.601,6.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run05,screen,auto,6,1,True,1,Launch PP GPU ops.,1.581,5.364,3.1,119401
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run05,screen,auto,6,1,True,1,Force,9.306,31.581,18.1,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run05,screen,auto,6,1,True,1,PME GPU mesh,1.312,4.451,2.6,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run05,screen,auto,6,1,True,1,Wait GPU NB local,0.36,1.223,0.7,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run05,screen,auto,6,1,True,1,Wait GPU state copy,34.364,116.618,66.9,133205
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run05,screen,auto,6,1,True,1,NB X/F buffer ops.,0.059,0.2,0.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run05,screen,auto,6,1,True,1,Kinetic energy,0.987,3.349,1.9,12001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run06,screen,auto,6,1,True,1,Neighbor search,3.123,10.6,6.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run06,screen,auto,6,1,True,1,Launch PP GPU ops.,1.576,5.349,3.1,119401
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run06,screen,auto,6,1,True,1,Force,9.298,31.555,18.1,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run06,screen,auto,6,1,True,1,PME GPU mesh,1.328,4.508,2.6,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run06,screen,auto,6,1,True,1,Wait GPU NB local,0.373,1.265,0.7,60001
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run06,screen,auto,6,1,True,1,Wait GPU state copy,34.299,116.399,66.9,133205
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run06,screen,auto,6,1,True,1,NB X/F buffer ops.,0.059,0.2,0.1,601
+RTX-5060-workstation,screen-auto-6x1-mps1-r1,run06,screen,auto,6,1,True,1,Kinetic energy,0.987,3.349,1.9,12001
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run01,screen,auto,2,2,True,1,Neighbor search,1.605,10.897,8.9,601
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run01,screen,auto,2,2,True,1,Launch PP GPU ops.,1.381,9.37,7.7,119401
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run01,screen,auto,2,2,True,1,Force,4.757,32.287,26.5,60001
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run01,screen,auto,2,2,True,1,PME GPU mesh,1.265,8.587,7.1,60001
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run01,screen,auto,2,2,True,1,Wait GPU NB local,0.125,0.852,0.7,60001
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run01,screen,auto,2,2,True,1,Wait GPU state copy,8.106,55.016,45.2,133205
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run01,screen,auto,2,2,True,1,NB X/F buffer ops.,0.031,0.211,0.2,601
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run01,screen,auto,2,2,True,1,Kinetic energy,0.493,3.344,2.7,12001
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run02,screen,auto,2,2,True,1,Neighbor search,1.605,10.891,8.9,601
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run02,screen,auto,2,2,True,1,Launch PP GPU ops.,1.401,9.509,7.8,119401
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run02,screen,auto,2,2,True,1,Force,4.751,32.243,26.5,60001
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run02,screen,auto,2,2,True,1,PME GPU mesh,1.274,8.646,7.1,60001
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run02,screen,auto,2,2,True,1,Wait GPU NB local,0.116,0.788,0.6,60001
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run02,screen,auto,2,2,True,1,Wait GPU state copy,8.124,55.142,45.3,133205
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run02,screen,auto,2,2,True,1,NB X/F buffer ops.,0.031,0.208,0.2,601
+RTX-5060-workstation,screen-auto-2x2-mps1-r1,run02,screen,auto,2,2,True,1,Kinetic energy,0.46,3.122,2.6,12001
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run01,screen,auto,2,3,True,1,Neighbor search,1.119,11.392,6.3,601
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run01,screen,auto,2,3,True,1,Launch PP GPU ops.,1.422,14.473,8.0,119401
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run01,screen,auto,2,3,True,1,Force,3.293,33.529,18.6,60001
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run01,screen,auto,2,3,True,1,PME GPU mesh,1.28,13.031,7.2,60001
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run01,screen,auto,2,3,True,1,Wait GPU NB local,0.176,1.797,1.0,60001
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run01,screen,auto,2,3,True,1,Wait GPU state copy,9.94,101.196,56.0,133205
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run01,screen,auto,2,3,True,1,NB X/F buffer ops.,0.022,0.225,0.1,601
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run01,screen,auto,2,3,True,1,Kinetic energy,0.327,3.324,1.8,12001
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run02,screen,auto,2,3,True,1,Neighbor search,1.121,11.417,6.3,601
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run02,screen,auto,2,3,True,1,Launch PP GPU ops.,1.408,14.333,7.9,119401
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run02,screen,auto,2,3,True,1,Force,3.288,33.478,18.5,60001
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run02,screen,auto,2,3,True,1,PME GPU mesh,1.277,13.001,7.2,60001
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run02,screen,auto,2,3,True,1,Wait GPU NB local,0.19,1.93,1.1,60001
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run02,screen,auto,2,3,True,1,Wait GPU state copy,9.944,101.243,56.0,133205
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run02,screen,auto,2,3,True,1,NB X/F buffer ops.,0.023,0.23,0.1,601
+RTX-5060-workstation,screen-auto-2x3-mps1-r1,run02,screen,auto,2,3,True,1,Kinetic energy,0.336,3.417,1.9,12001
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run01,screen,auto,2,4,True,1,Neighbor search,0.899,12.208,5.1,601
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run01,screen,auto,2,4,True,1,Launch PP GPU ops.,1.409,19.125,8.0,119401
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run01,screen,auto,2,4,True,1,Force,2.585,35.096,14.6,60001
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run01,screen,auto,2,4,True,1,PME GPU mesh,1.282,17.406,7.2,60001
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run01,screen,auto,2,4,True,1,Wait GPU NB local,0.244,3.315,1.4,60001
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run01,screen,auto,2,4,True,1,Wait GPU state copy,10.853,147.326,61.3,133205
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run01,screen,auto,2,4,True,1,NB X/F buffer ops.,0.017,0.233,0.1,601
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run01,screen,auto,2,4,True,1,Kinetic energy,0.258,3.504,1.5,12001
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run02,screen,auto,2,4,True,1,Neighbor search,0.903,12.264,5.1,601
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run02,screen,auto,2,4,True,1,Launch PP GPU ops.,1.424,19.329,8.0,119401
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run02,screen,auto,2,4,True,1,Force,2.604,35.354,14.7,60001
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run02,screen,auto,2,4,True,1,PME GPU mesh,1.288,17.487,7.3,60001
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run02,screen,auto,2,4,True,1,Wait GPU NB local,0.229,3.109,1.3,60001
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run02,screen,auto,2,4,True,1,Wait GPU state copy,10.826,146.956,61.2,133205
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run02,screen,auto,2,4,True,1,NB X/F buffer ops.,0.018,0.239,0.1,601
+RTX-5060-workstation,screen-auto-2x4-mps1-r1,run02,screen,auto,2,4,True,1,Kinetic energy,0.245,3.328,1.4,12001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run01,screen,auto,4,2,True,1,Neighbor search,1.734,11.77,5.2,601
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run01,screen,auto,4,2,True,1,Launch PP GPU ops.,1.539,10.448,4.6,119401
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run01,screen,auto,4,2,True,1,Force,4.996,33.91,15.1,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run01,screen,auto,4,2,True,1,PME GPU mesh,1.338,9.084,4.0,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run01,screen,auto,4,2,True,1,Wait GPU NB local,0.309,2.098,0.9,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run01,screen,auto,4,2,True,1,Wait GPU state copy,22.514,152.809,67.9,133205
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run01,screen,auto,4,2,True,1,NB X/F buffer ops.,0.032,0.218,0.1,601
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run01,screen,auto,4,2,True,1,Kinetic energy,0.478,3.246,1.4,12001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run02,screen,auto,4,2,True,1,Neighbor search,1.72,11.672,5.2,601
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run02,screen,auto,4,2,True,1,Launch PP GPU ops.,1.517,10.296,4.6,119401
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run02,screen,auto,4,2,True,1,Force,4.953,33.619,14.9,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run02,screen,auto,4,2,True,1,PME GPU mesh,1.324,8.984,4.0,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run02,screen,auto,4,2,True,1,Wait GPU NB local,0.317,2.154,1.0,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run02,screen,auto,4,2,True,1,Wait GPU state copy,22.598,153.38,68.1,133205
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run02,screen,auto,4,2,True,1,NB X/F buffer ops.,0.031,0.208,0.1,601
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run02,screen,auto,4,2,True,1,Kinetic energy,0.509,3.454,1.5,12001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run03,screen,auto,4,2,True,1,Neighbor search,1.713,11.625,5.2,601
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run03,screen,auto,4,2,True,1,Launch PP GPU ops.,1.514,10.274,4.6,119401
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run03,screen,auto,4,2,True,1,Force,4.949,33.587,14.9,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run03,screen,auto,4,2,True,1,PME GPU mesh,1.322,8.971,4.0,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run03,screen,auto,4,2,True,1,Wait GPU NB local,0.313,2.127,0.9,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run03,screen,auto,4,2,True,1,Wait GPU state copy,22.597,153.369,68.3,133205
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run03,screen,auto,4,2,True,1,NB X/F buffer ops.,0.031,0.213,0.1,601
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run03,screen,auto,4,2,True,1,Kinetic energy,0.475,3.223,1.4,12001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run04,screen,auto,4,2,True,1,Neighbor search,1.715,11.638,5.2,601
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run04,screen,auto,4,2,True,1,Launch PP GPU ops.,1.505,10.212,4.5,119401
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run04,screen,auto,4,2,True,1,Force,4.952,33.61,15.0,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run04,screen,auto,4,2,True,1,PME GPU mesh,1.32,8.961,4.0,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run04,screen,auto,4,2,True,1,Wait GPU NB local,0.317,2.153,1.0,60001
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run04,screen,auto,4,2,True,1,Wait GPU state copy,22.556,153.093,68.2,133205
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run04,screen,auto,4,2,True,1,NB X/F buffer ops.,0.032,0.216,0.1,601
+RTX-5060-workstation,screen-auto-4x2-mps1-r1,run04,screen,auto,4,2,True,1,Kinetic energy,0.477,3.239,1.4,12001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run01,screen,auto,4,3,True,1,Neighbor search,1.581,16.094,4.8,601
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run01,screen,auto,4,3,True,1,Launch PP GPU ops.,2.048,20.852,6.2,119401
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run01,screen,auto,4,3,True,1,Force,4.501,45.819,13.6,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run01,screen,auto,4,3,True,1,PME GPU mesh,1.773,18.054,5.4,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run01,screen,auto,4,3,True,1,Wait GPU NB local,0.322,3.279,1.0,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run01,screen,auto,4,3,True,1,Wait GPU state copy,22.304,227.077,67.3,133205
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run01,screen,auto,4,3,True,1,NB X/F buffer ops.,0.028,0.288,0.1,601
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run01,screen,auto,4,3,True,1,Kinetic energy,0.359,3.657,1.1,12001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run02,screen,auto,4,3,True,1,Neighbor search,1.592,16.213,4.8,601
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run02,screen,auto,4,3,True,1,Launch PP GPU ops.,2.051,20.883,6.2,119401
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run02,screen,auto,4,3,True,1,Force,4.626,47.093,14.0,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run02,screen,auto,4,3,True,1,PME GPU mesh,1.769,18.008,5.3,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run02,screen,auto,4,3,True,1,Wait GPU NB local,0.312,3.181,0.9,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run02,screen,auto,4,3,True,1,Wait GPU state copy,22.124,225.236,66.8,133205
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run02,screen,auto,4,3,True,1,NB X/F buffer ops.,0.029,0.296,0.1,601
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run02,screen,auto,4,3,True,1,Kinetic energy,0.377,3.837,1.1,12001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run03,screen,auto,4,3,True,1,Neighbor search,1.586,16.143,4.8,601
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run03,screen,auto,4,3,True,1,Launch PP GPU ops.,1.51,15.374,4.6,119401
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run03,screen,auto,4,3,True,1,Force,4.432,45.117,13.4,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run03,screen,auto,4,3,True,1,PME GPU mesh,1.321,13.444,4.0,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run03,screen,auto,4,3,True,1,Wait GPU NB local,0.328,3.344,1.0,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run03,screen,auto,4,3,True,1,Wait GPU state copy,23.378,238.006,70.6,133205
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run03,screen,auto,4,3,True,1,NB X/F buffer ops.,0.027,0.274,0.1,601
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run03,screen,auto,4,3,True,1,Kinetic energy,0.346,3.525,1.0,12001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run04,screen,auto,4,3,True,1,Neighbor search,1.432,14.575,4.3,601
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run04,screen,auto,4,3,True,1,Launch PP GPU ops.,2.071,21.083,6.2,119401
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run04,screen,auto,4,3,True,1,Force,4.304,43.814,13.0,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run04,screen,auto,4,3,True,1,PME GPU mesh,1.778,18.1,5.4,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run04,screen,auto,4,3,True,1,Wait GPU NB local,0.32,3.256,1.0,60001
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run04,screen,auto,4,3,True,1,Wait GPU state copy,22.629,230.382,68.3,133205
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run04,screen,auto,4,3,True,1,NB X/F buffer ops.,0.027,0.277,0.1,601
+RTX-5060-workstation,screen-auto-4x3-mps1-r1,run04,screen,auto,4,3,True,1,Kinetic energy,0.368,3.744,1.1,12001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run01,screen,auto,4,4,True,1,Neighbor search,1.236,16.78,3.8,601
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run01,screen,auto,4,4,True,1,Launch PP GPU ops.,2.186,29.676,6.7,119401
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run01,screen,auto,4,4,True,1,Force,4.173,56.641,12.7,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run01,screen,auto,4,4,True,1,PME GPU mesh,1.866,25.336,5.7,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run01,screen,auto,4,4,True,1,Wait GPU NB local,0.349,4.742,1.1,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run01,screen,auto,4,4,True,1,Wait GPU state copy,22.358,303.499,68.1,133205
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run01,screen,auto,4,4,True,1,NB X/F buffer ops.,0.023,0.308,0.1,601
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run01,screen,auto,4,4,True,1,Kinetic energy,0.386,5.243,1.2,12001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run02,screen,auto,4,4,True,1,Neighbor search,1.268,17.216,3.9,601
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run02,screen,auto,4,4,True,1,Launch PP GPU ops.,2.126,28.862,6.5,119401
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run02,screen,auto,4,4,True,1,Force,4.035,54.775,12.3,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run02,screen,auto,4,4,True,1,PME GPU mesh,1.84,24.976,5.6,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run02,screen,auto,4,4,True,1,Wait GPU NB local,0.361,4.899,1.1,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run02,screen,auto,4,4,True,1,Wait GPU state copy,22.644,307.383,68.8,133205
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run02,screen,auto,4,4,True,1,NB X/F buffer ops.,0.03,0.41,0.1,601
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run02,screen,auto,4,4,True,1,Kinetic energy,0.355,4.819,1.1,12001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run03,screen,auto,4,4,True,1,Neighbor search,1.228,16.664,3.7,601
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run03,screen,auto,4,4,True,1,Launch PP GPU ops.,2.047,27.785,6.2,119401
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run03,screen,auto,4,4,True,1,Force,4.493,60.989,13.6,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run03,screen,auto,4,4,True,1,PME GPU mesh,1.776,24.112,5.4,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run03,screen,auto,4,4,True,1,Wait GPU NB local,0.357,4.846,1.1,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run03,screen,auto,4,4,True,1,Wait GPU state copy,22.471,305.037,68.0,133205
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run03,screen,auto,4,4,True,1,NB X/F buffer ops.,0.026,0.351,0.1,601
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run03,screen,auto,4,4,True,1,Kinetic energy,0.415,5.631,1.3,12001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run04,screen,auto,4,4,True,1,Neighbor search,1.236,16.784,3.8,601
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run04,screen,auto,4,4,True,1,Launch PP GPU ops.,2.09,28.376,6.3,119401
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run04,screen,auto,4,4,True,1,Force,3.951,53.626,12.0,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run04,screen,auto,4,4,True,1,PME GPU mesh,1.797,24.399,5.5,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run04,screen,auto,4,4,True,1,Wait GPU NB local,0.351,4.758,1.1,60001
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run04,screen,auto,4,4,True,1,Wait GPU state copy,22.889,310.703,69.5,133205
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run04,screen,auto,4,4,True,1,NB X/F buffer ops.,0.024,0.321,0.1,601
+RTX-5060-workstation,screen-auto-4x4-mps1-r1,run04,screen,auto,4,4,True,1,Kinetic energy,0.348,4.723,1.1,12001
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run01,screen,gpu-graphs,2,1,True,1,Neighbor search,2.985,10.132,15.3,601
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run01,screen,gpu-graphs,2,1,True,1,Launch PP GPU ops.,0.474,1.609,2.4,37801
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run01,screen,gpu-graphs,2,1,True,1,Force,0.01,0.035,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run01,screen,gpu-graphs,2,1,True,1,PME GPU mesh,0.46,1.56,2.4,19201
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run01,screen,gpu-graphs,2,1,True,1,Wait Bonded GPU,0.01,0.034,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run01,screen,gpu-graphs,2,1,True,1,Wait GPU NB local,0.297,1.009,1.5,19201
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run01,screen,gpu-graphs,2,1,True,1,Wait GPU state copy,13.793,46.807,70.8,14405
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run01,screen,gpu-graphs,2,1,True,1,NB X/F buffer ops.,0.058,0.198,0.3,601
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run01,screen,gpu-graphs,2,1,True,1,Kinetic energy,0.96,3.258,4.9,12001
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run01,screen,gpu-graphs,2,1,True,1,MD Graph,0.263,0.891,1.3,44400
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run02,screen,gpu-graphs,2,1,True,1,Neighbor search,2.984,10.127,15.3,601
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run02,screen,gpu-graphs,2,1,True,1,Launch PP GPU ops.,0.475,1.612,2.4,37801
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run02,screen,gpu-graphs,2,1,True,1,Force,0.01,0.034,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run02,screen,gpu-graphs,2,1,True,1,PME GPU mesh,0.461,1.564,2.4,19201
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run02,screen,gpu-graphs,2,1,True,1,Wait Bonded GPU,0.008,0.027,0.0,601
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run02,screen,gpu-graphs,2,1,True,1,Wait GPU NB local,0.299,1.016,1.5,19201
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run02,screen,gpu-graphs,2,1,True,1,Wait GPU state copy,13.799,46.827,70.8,14405
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run02,screen,gpu-graphs,2,1,True,1,NB X/F buffer ops.,0.058,0.196,0.3,601
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run02,screen,gpu-graphs,2,1,True,1,Kinetic energy,0.963,3.267,4.9,12001
+RTX-5060-workstation,screen-gpu-graphs-2x1-mps1-r1,run02,screen,gpu-graphs,2,1,True,1,MD Graph,0.264,0.894,1.4,44400
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run01,screen,gpu-graphs,4,1,True,1,Neighbor search,3.051,10.355,8.7,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run01,screen,gpu-graphs,4,1,True,1,Launch PP GPU ops.,0.523,1.776,1.5,37801
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run01,screen,gpu-graphs,4,1,True,1,Force,0.012,0.04,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run01,screen,gpu-graphs,4,1,True,1,PME GPU mesh,0.474,1.608,1.3,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run01,screen,gpu-graphs,4,1,True,1,Wait Bonded GPU,0.043,0.147,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run01,screen,gpu-graphs,4,1,True,1,Wait GPU NB local,0.491,1.665,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run01,screen,gpu-graphs,4,1,True,1,Wait GPU state copy,29.258,99.291,83.0,14405
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run01,screen,gpu-graphs,4,1,True,1,NB X/F buffer ops.,0.059,0.199,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run01,screen,gpu-graphs,4,1,True,1,Kinetic energy,0.909,3.083,2.6,12001
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run01,screen,gpu-graphs,4,1,True,1,MD Graph,0.271,0.92,0.8,44400
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run02,screen,gpu-graphs,4,1,True,1,Neighbor search,3.042,10.324,8.6,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run02,screen,gpu-graphs,4,1,True,1,Launch PP GPU ops.,0.518,1.758,1.5,37801
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run02,screen,gpu-graphs,4,1,True,1,Force,0.011,0.038,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run02,screen,gpu-graphs,4,1,True,1,PME GPU mesh,0.472,1.602,1.3,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run02,screen,gpu-graphs,4,1,True,1,Wait Bonded GPU,0.043,0.147,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run02,screen,gpu-graphs,4,1,True,1,Wait GPU NB local,0.484,1.642,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run02,screen,gpu-graphs,4,1,True,1,Wait GPU state copy,29.366,99.658,83.0,14405
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run02,screen,gpu-graphs,4,1,True,1,NB X/F buffer ops.,0.058,0.197,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run02,screen,gpu-graphs,4,1,True,1,Kinetic energy,0.974,3.307,2.8,12001
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run02,screen,gpu-graphs,4,1,True,1,MD Graph,0.273,0.927,0.8,44400
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run03,screen,gpu-graphs,4,1,True,1,Neighbor search,3.043,10.328,8.6,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run03,screen,gpu-graphs,4,1,True,1,Launch PP GPU ops.,0.524,1.778,1.5,37801
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run03,screen,gpu-graphs,4,1,True,1,Force,0.013,0.043,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run03,screen,gpu-graphs,4,1,True,1,PME GPU mesh,0.47,1.596,1.3,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run03,screen,gpu-graphs,4,1,True,1,Wait Bonded GPU,0.04,0.135,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run03,screen,gpu-graphs,4,1,True,1,Wait GPU NB local,0.491,1.665,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run03,screen,gpu-graphs,4,1,True,1,Wait GPU state copy,29.319,99.498,83.1,14405
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run03,screen,gpu-graphs,4,1,True,1,NB X/F buffer ops.,0.059,0.199,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run03,screen,gpu-graphs,4,1,True,1,Kinetic energy,0.908,3.082,2.6,12001
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run03,screen,gpu-graphs,4,1,True,1,MD Graph,0.273,0.926,0.8,44400
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run04,screen,gpu-graphs,4,1,True,1,Neighbor search,3.054,10.366,8.6,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run04,screen,gpu-graphs,4,1,True,1,Launch PP GPU ops.,0.529,1.794,1.5,37801
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run04,screen,gpu-graphs,4,1,True,1,Force,0.013,0.045,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run04,screen,gpu-graphs,4,1,True,1,PME GPU mesh,0.477,1.62,1.3,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run04,screen,gpu-graphs,4,1,True,1,Wait Bonded GPU,0.042,0.144,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run04,screen,gpu-graphs,4,1,True,1,Wait GPU NB local,0.486,1.651,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run04,screen,gpu-graphs,4,1,True,1,Wait GPU state copy,29.358,99.628,82.8,14405
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run04,screen,gpu-graphs,4,1,True,1,NB X/F buffer ops.,0.059,0.2,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run04,screen,gpu-graphs,4,1,True,1,Kinetic energy,0.977,3.314,2.8,12001
+RTX-5060-workstation,screen-gpu-graphs-4x1-mps1-r1,run04,screen,gpu-graphs,4,1,True,1,MD Graph,0.272,0.924,0.8,44400
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run01,screen,gpu-graphs,6,1,True,1,Neighbor search,3.16,10.722,5.7,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run01,screen,gpu-graphs,6,1,True,1,Launch PP GPU ops.,0.574,1.947,1.0,37801
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run01,screen,gpu-graphs,6,1,True,1,Force,0.017,0.059,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run01,screen,gpu-graphs,6,1,True,1,PME GPU mesh,0.49,1.661,0.9,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run01,screen,gpu-graphs,6,1,True,1,Wait Bonded GPU,0.085,0.289,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run01,screen,gpu-graphs,6,1,True,1,Wait GPU NB local,0.629,2.134,1.1,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run01,screen,gpu-graphs,6,1,True,1,Wait GPU state copy,49.443,167.789,88.4,14405
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run01,screen,gpu-graphs,6,1,True,1,NB X/F buffer ops.,0.06,0.204,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run01,screen,gpu-graphs,6,1,True,1,Kinetic energy,0.996,3.379,1.8,12001
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run01,screen,gpu-graphs,6,1,True,1,MD Graph,0.282,0.957,0.5,44400
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run02,screen,gpu-graphs,6,1,True,1,Neighbor search,3.17,10.757,5.7,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run02,screen,gpu-graphs,6,1,True,1,Launch PP GPU ops.,0.577,1.958,1.0,37801
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run02,screen,gpu-graphs,6,1,True,1,Force,0.017,0.059,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run02,screen,gpu-graphs,6,1,True,1,PME GPU mesh,0.494,1.675,0.9,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run02,screen,gpu-graphs,6,1,True,1,Wait Bonded GPU,0.083,0.283,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run02,screen,gpu-graphs,6,1,True,1,Wait GPU NB local,0.637,2.162,1.1,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run02,screen,gpu-graphs,6,1,True,1,Wait GPU state copy,49.579,168.253,88.4,14405
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run02,screen,gpu-graphs,6,1,True,1,NB X/F buffer ops.,0.063,0.215,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run02,screen,gpu-graphs,6,1,True,1,Kinetic energy,0.996,3.38,1.8,12001
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run02,screen,gpu-graphs,6,1,True,1,MD Graph,0.285,0.967,0.5,44400
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run03,screen,gpu-graphs,6,1,True,1,Neighbor search,3.161,10.727,5.7,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run03,screen,gpu-graphs,6,1,True,1,Launch PP GPU ops.,0.571,1.939,1.0,37801
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run03,screen,gpu-graphs,6,1,True,1,Force,0.016,0.053,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run03,screen,gpu-graphs,6,1,True,1,PME GPU mesh,0.489,1.658,0.9,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run03,screen,gpu-graphs,6,1,True,1,Wait Bonded GPU,0.085,0.287,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run03,screen,gpu-graphs,6,1,True,1,Wait GPU NB local,0.648,2.2,1.2,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run03,screen,gpu-graphs,6,1,True,1,Wait GPU state copy,49.522,168.059,88.5,14405
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run03,screen,gpu-graphs,6,1,True,1,NB X/F buffer ops.,0.062,0.212,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run03,screen,gpu-graphs,6,1,True,1,Kinetic energy,0.928,3.151,1.7,12001
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run03,screen,gpu-graphs,6,1,True,1,MD Graph,0.282,0.958,0.5,44400
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run04,screen,gpu-graphs,6,1,True,1,Neighbor search,3.161,10.729,5.7,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run04,screen,gpu-graphs,6,1,True,1,Launch PP GPU ops.,0.574,1.949,1.0,37801
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run04,screen,gpu-graphs,6,1,True,1,Force,0.017,0.057,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run04,screen,gpu-graphs,6,1,True,1,PME GPU mesh,0.492,1.671,0.9,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run04,screen,gpu-graphs,6,1,True,1,Wait Bonded GPU,0.085,0.29,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run04,screen,gpu-graphs,6,1,True,1,Wait GPU NB local,0.639,2.169,1.1,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run04,screen,gpu-graphs,6,1,True,1,Wait GPU state copy,49.365,167.527,88.4,14405
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run04,screen,gpu-graphs,6,1,True,1,NB X/F buffer ops.,0.062,0.21,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run04,screen,gpu-graphs,6,1,True,1,Kinetic energy,0.995,3.375,1.8,12001
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run04,screen,gpu-graphs,6,1,True,1,MD Graph,0.287,0.974,0.5,44400
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run05,screen,gpu-graphs,6,1,True,1,Neighbor search,3.194,10.839,5.7,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run05,screen,gpu-graphs,6,1,True,1,Launch PP GPU ops.,0.583,1.979,1.0,37801
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run05,screen,gpu-graphs,6,1,True,1,Force,0.017,0.059,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run05,screen,gpu-graphs,6,1,True,1,PME GPU mesh,0.496,1.683,0.9,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run05,screen,gpu-graphs,6,1,True,1,Wait Bonded GPU,0.082,0.278,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run05,screen,gpu-graphs,6,1,True,1,Wait GPU NB local,0.631,2.141,1.1,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run05,screen,gpu-graphs,6,1,True,1,Wait GPU state copy,49.405,167.662,88.4,14405
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run05,screen,gpu-graphs,6,1,True,1,NB X/F buffer ops.,0.062,0.211,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run05,screen,gpu-graphs,6,1,True,1,Kinetic energy,0.931,3.158,1.7,12001
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run05,screen,gpu-graphs,6,1,True,1,MD Graph,0.285,0.967,0.5,44400
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run06,screen,gpu-graphs,6,1,True,1,Neighbor search,3.159,10.722,5.6,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run06,screen,gpu-graphs,6,1,True,1,Launch PP GPU ops.,0.573,1.945,1.0,37801
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run06,screen,gpu-graphs,6,1,True,1,Force,0.017,0.058,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run06,screen,gpu-graphs,6,1,True,1,PME GPU mesh,0.489,1.659,0.9,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run06,screen,gpu-graphs,6,1,True,1,Wait Bonded GPU,0.084,0.283,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run06,screen,gpu-graphs,6,1,True,1,Wait GPU NB local,0.622,2.111,1.1,19201
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run06,screen,gpu-graphs,6,1,True,1,Wait GPU state copy,49.649,168.49,88.5,14405
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run06,screen,gpu-graphs,6,1,True,1,NB X/F buffer ops.,0.061,0.208,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run06,screen,gpu-graphs,6,1,True,1,Kinetic energy,0.994,3.374,1.8,12001
+RTX-5060-workstation,screen-gpu-graphs-6x1-mps1-r1,run06,screen,gpu-graphs,6,1,True,1,MD Graph,0.282,0.957,0.5,44400
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run01,screen,gpu-graphs,2,2,True,1,Neighbor search,1.592,10.807,8.6,601
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run01,screen,gpu-graphs,2,2,True,1,Launch PP GPU ops.,0.481,3.265,2.6,37801
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run01,screen,gpu-graphs,2,2,True,1,Force,0.01,0.069,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run01,screen,gpu-graphs,2,2,True,1,PME GPU mesh,0.462,3.137,2.5,19201
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run01,screen,gpu-graphs,2,2,True,1,Wait Bonded GPU,0.024,0.161,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run01,screen,gpu-graphs,2,2,True,1,Wait GPU NB local,0.307,2.083,1.7,19201
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run01,screen,gpu-graphs,2,2,True,1,Wait GPU state copy,14.787,100.365,79.8,14405
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run01,screen,gpu-graphs,2,2,True,1,NB X/F buffer ops.,0.031,0.207,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run01,screen,gpu-graphs,2,2,True,1,Kinetic energy,0.464,3.149,2.5,12001
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run01,screen,gpu-graphs,2,2,True,1,MD Graph,0.266,1.804,1.4,44400
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run02,screen,gpu-graphs,2,2,True,1,Neighbor search,1.606,10.902,8.7,601
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run02,screen,gpu-graphs,2,2,True,1,Launch PP GPU ops.,0.487,3.302,2.6,37801
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run02,screen,gpu-graphs,2,2,True,1,Force,0.01,0.068,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run02,screen,gpu-graphs,2,2,True,1,PME GPU mesh,0.462,3.135,2.5,19201
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run02,screen,gpu-graphs,2,2,True,1,Wait Bonded GPU,0.023,0.154,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run02,screen,gpu-graphs,2,2,True,1,Wait GPU NB local,0.307,2.086,1.7,19201
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run02,screen,gpu-graphs,2,2,True,1,Wait GPU state copy,14.765,100.211,79.6,14405
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run02,screen,gpu-graphs,2,2,True,1,NB X/F buffer ops.,0.031,0.207,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run02,screen,gpu-graphs,2,2,True,1,Kinetic energy,0.465,3.155,2.5,12001
+RTX-5060-workstation,screen-gpu-graphs-2x2-mps1-r1,run02,screen,gpu-graphs,2,2,True,1,MD Graph,0.268,1.82,1.4,44400
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run01,screen,gpu-graphs,2,3,True,1,Neighbor search,1.115,11.349,6.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run01,screen,gpu-graphs,2,3,True,1,Launch PP GPU ops.,0.487,4.961,2.6,37801
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run01,screen,gpu-graphs,2,3,True,1,Force,0.009,0.096,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run01,screen,gpu-graphs,2,3,True,1,PME GPU mesh,0.454,4.621,2.5,19201
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run01,screen,gpu-graphs,2,3,True,1,Wait Bonded GPU,0.03,0.301,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run01,screen,gpu-graphs,2,3,True,1,Wait GPU NB local,0.316,3.219,1.7,19201
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run01,screen,gpu-graphs,2,3,True,1,Wait GPU state copy,15.272,155.477,83.0,14405
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run01,screen,gpu-graphs,2,3,True,1,NB X/F buffer ops.,0.022,0.22,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run01,screen,gpu-graphs,2,3,True,1,Kinetic energy,0.336,3.418,1.8,12001
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run01,screen,gpu-graphs,2,3,True,1,MD Graph,0.264,2.693,1.4,44400
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run02,screen,gpu-graphs,2,3,True,1,Neighbor search,1.109,11.292,6.0,601
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run02,screen,gpu-graphs,2,3,True,1,Launch PP GPU ops.,0.488,4.972,2.7,37801
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run02,screen,gpu-graphs,2,3,True,1,Force,0.01,0.106,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run02,screen,gpu-graphs,2,3,True,1,PME GPU mesh,0.455,4.628,2.5,19201
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run02,screen,gpu-graphs,2,3,True,1,Wait Bonded GPU,0.027,0.275,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run02,screen,gpu-graphs,2,3,True,1,Wait GPU NB local,0.316,3.213,1.7,19201
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run02,screen,gpu-graphs,2,3,True,1,Wait GPU state copy,15.289,155.659,83.1,14405
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run02,screen,gpu-graphs,2,3,True,1,NB X/F buffer ops.,0.022,0.223,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run02,screen,gpu-graphs,2,3,True,1,Kinetic energy,0.326,3.323,1.8,12001
+RTX-5060-workstation,screen-gpu-graphs-2x3-mps1-r1,run02,screen,gpu-graphs,2,3,True,1,MD Graph,0.265,2.698,1.4,44400
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run01,screen,gpu-graphs,2,4,True,1,Neighbor search,0.901,12.229,4.9,601
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run01,screen,gpu-graphs,2,4,True,1,Launch PP GPU ops.,0.499,6.78,2.7,37801
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run01,screen,gpu-graphs,2,4,True,1,Force,0.01,0.133,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run01,screen,gpu-graphs,2,4,True,1,PME GPU mesh,0.46,6.24,2.5,19201
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run01,screen,gpu-graphs,2,4,True,1,Wait Bonded GPU,0.026,0.356,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run01,screen,gpu-graphs,2,4,True,1,Wait GPU NB local,0.322,4.368,1.8,19201
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run01,screen,gpu-graphs,2,4,True,1,Wait GPU state copy,15.509,210.531,84.5,14405
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run01,screen,gpu-graphs,2,4,True,1,NB X/F buffer ops.,0.018,0.244,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run01,screen,gpu-graphs,2,4,True,1,Kinetic energy,0.243,3.298,1.3,12001
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run01,screen,gpu-graphs,2,4,True,1,MD Graph,0.269,3.652,1.5,44400
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run02,screen,gpu-graphs,2,4,True,1,Neighbor search,0.903,12.252,4.9,601
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run02,screen,gpu-graphs,2,4,True,1,Launch PP GPU ops.,0.501,6.796,2.7,37801
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run02,screen,gpu-graphs,2,4,True,1,Force,0.01,0.131,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run02,screen,gpu-graphs,2,4,True,1,PME GPU mesh,0.462,6.274,2.5,19201
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run02,screen,gpu-graphs,2,4,True,1,Wait Bonded GPU,0.026,0.355,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run02,screen,gpu-graphs,2,4,True,1,Wait GPU NB local,0.327,4.443,1.8,19201
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run02,screen,gpu-graphs,2,4,True,1,Wait GPU state copy,15.496,210.343,84.5,14405
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run02,screen,gpu-graphs,2,4,True,1,NB X/F buffer ops.,0.018,0.246,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run02,screen,gpu-graphs,2,4,True,1,Kinetic energy,0.243,3.3,1.3,12001
+RTX-5060-workstation,screen-gpu-graphs-2x4-mps1-r1,run02,screen,gpu-graphs,2,4,True,1,MD Graph,0.27,3.658,1.5,44400
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run01,screen,gpu-graphs,4,2,True,1,Neighbor search,1.717,11.657,4.9,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run01,screen,gpu-graphs,4,2,True,1,Launch PP GPU ops.,0.534,3.627,1.5,37801
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run01,screen,gpu-graphs,4,2,True,1,Force,0.011,0.074,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run01,screen,gpu-graphs,4,2,True,1,PME GPU mesh,0.475,3.224,1.3,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run01,screen,gpu-graphs,4,2,True,1,Wait Bonded GPU,0.042,0.284,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run01,screen,gpu-graphs,4,2,True,1,Wait GPU NB local,0.521,3.539,1.5,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run01,screen,gpu-graphs,4,2,True,1,Wait GPU state copy,31.069,210.871,88.0,14405
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run01,screen,gpu-graphs,4,2,True,1,NB X/F buffer ops.,0.032,0.215,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run01,screen,gpu-graphs,4,2,True,1,Kinetic energy,0.501,3.402,1.4,12001
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run01,screen,gpu-graphs,4,2,True,1,MD Graph,0.276,1.877,0.8,44400
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run02,screen,gpu-graphs,4,2,True,1,Neighbor search,1.732,11.757,4.9,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run02,screen,gpu-graphs,4,2,True,1,Launch PP GPU ops.,0.537,3.646,1.5,37801
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run02,screen,gpu-graphs,4,2,True,1,Force,0.011,0.078,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run02,screen,gpu-graphs,4,2,True,1,PME GPU mesh,0.475,3.226,1.3,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run02,screen,gpu-graphs,4,2,True,1,Wait Bonded GPU,0.04,0.269,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run02,screen,gpu-graphs,4,2,True,1,Wait GPU NB local,0.5,3.395,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run02,screen,gpu-graphs,4,2,True,1,Wait GPU state copy,31.042,210.689,88.0,14405
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run02,screen,gpu-graphs,4,2,True,1,NB X/F buffer ops.,0.032,0.217,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run02,screen,gpu-graphs,4,2,True,1,Kinetic energy,0.499,3.389,1.4,12001
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run02,screen,gpu-graphs,4,2,True,1,MD Graph,0.279,1.89,0.8,44400
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run03,screen,gpu-graphs,4,2,True,1,Neighbor search,1.716,11.647,4.9,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run03,screen,gpu-graphs,4,2,True,1,Launch PP GPU ops.,0.535,3.633,1.5,37801
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run03,screen,gpu-graphs,4,2,True,1,Force,0.011,0.073,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run03,screen,gpu-graphs,4,2,True,1,PME GPU mesh,0.477,3.239,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run03,screen,gpu-graphs,4,2,True,1,Wait Bonded GPU,0.039,0.265,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run03,screen,gpu-graphs,4,2,True,1,Wait GPU NB local,0.521,3.534,1.5,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run03,screen,gpu-graphs,4,2,True,1,Wait GPU state copy,30.932,209.941,87.9,14405
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run03,screen,gpu-graphs,4,2,True,1,NB X/F buffer ops.,0.032,0.218,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run03,screen,gpu-graphs,4,2,True,1,Kinetic energy,0.521,3.534,1.5,12001
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run03,screen,gpu-graphs,4,2,True,1,MD Graph,0.278,1.89,0.8,44400
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run04,screen,gpu-graphs,4,2,True,1,Neighbor search,1.735,11.776,4.9,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run04,screen,gpu-graphs,4,2,True,1,Launch PP GPU ops.,0.537,3.646,1.5,37801
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run04,screen,gpu-graphs,4,2,True,1,Force,0.011,0.075,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run04,screen,gpu-graphs,4,2,True,1,PME GPU mesh,0.479,3.249,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run04,screen,gpu-graphs,4,2,True,1,Wait Bonded GPU,0.04,0.268,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run04,screen,gpu-graphs,4,2,True,1,Wait GPU NB local,0.512,3.473,1.5,19201
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run04,screen,gpu-graphs,4,2,True,1,Wait GPU state copy,31.014,210.498,87.9,14405
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run04,screen,gpu-graphs,4,2,True,1,NB X/F buffer ops.,0.032,0.217,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run04,screen,gpu-graphs,4,2,True,1,Kinetic energy,0.523,3.551,1.5,12001
+RTX-5060-workstation,screen-gpu-graphs-4x2-mps1-r1,run04,screen,gpu-graphs,4,2,True,1,MD Graph,0.28,1.898,0.8,44400
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run01,screen,gpu-graphs,4,3,True,1,Neighbor search,1.444,14.701,4.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run01,screen,gpu-graphs,4,3,True,1,Launch PP GPU ops.,0.636,6.476,1.8,37801
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run01,screen,gpu-graphs,4,3,True,1,Force,0.013,0.132,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run01,screen,gpu-graphs,4,3,True,1,PME GPU mesh,0.571,5.816,1.6,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run01,screen,gpu-graphs,4,3,True,1,Wait Bonded GPU,0.038,0.39,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run01,screen,gpu-graphs,4,3,True,1,Wait GPU NB local,0.518,5.278,1.5,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run01,screen,gpu-graphs,4,3,True,1,Wait GPU state copy,31.128,316.907,88.4,14405
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run01,screen,gpu-graphs,4,3,True,1,NB X/F buffer ops.,0.029,0.292,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run01,screen,gpu-graphs,4,3,True,1,Kinetic energy,0.398,4.048,1.1,12001
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run01,screen,gpu-graphs,4,3,True,1,MD Graph,0.327,3.33,0.9,44400
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run02,screen,gpu-graphs,4,3,True,1,Neighbor search,1.465,14.914,4.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run02,screen,gpu-graphs,4,3,True,1,Launch PP GPU ops.,0.632,6.434,1.8,37801
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run02,screen,gpu-graphs,4,3,True,1,Force,0.013,0.133,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run02,screen,gpu-graphs,4,3,True,1,PME GPU mesh,0.564,5.74,1.6,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run02,screen,gpu-graphs,4,3,True,1,Wait Bonded GPU,0.039,0.402,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run02,screen,gpu-graphs,4,3,True,1,Wait GPU NB local,0.505,5.144,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run02,screen,gpu-graphs,4,3,True,1,Wait GPU state copy,31.251,318.164,88.4,14405
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run02,screen,gpu-graphs,4,3,True,1,NB X/F buffer ops.,0.028,0.29,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run02,screen,gpu-graphs,4,3,True,1,Kinetic energy,0.408,4.154,1.2,12001
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run02,screen,gpu-graphs,4,3,True,1,MD Graph,0.325,3.308,0.9,44400
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run03,screen,gpu-graphs,4,3,True,1,Neighbor search,1.459,14.849,4.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run03,screen,gpu-graphs,4,3,True,1,Launch PP GPU ops.,0.607,6.182,1.7,37801
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run03,screen,gpu-graphs,4,3,True,1,Force,0.012,0.124,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run03,screen,gpu-graphs,4,3,True,1,PME GPU mesh,0.545,5.546,1.5,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run03,screen,gpu-graphs,4,3,True,1,Wait Bonded GPU,0.038,0.389,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run03,screen,gpu-graphs,4,3,True,1,Wait GPU NB local,0.524,5.337,1.5,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run03,screen,gpu-graphs,4,3,True,1,Wait GPU state copy,31.265,318.301,88.5,14405
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run03,screen,gpu-graphs,4,3,True,1,NB X/F buffer ops.,0.027,0.276,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run03,screen,gpu-graphs,4,3,True,1,Kinetic energy,0.403,4.107,1.1,12001
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run03,screen,gpu-graphs,4,3,True,1,MD Graph,0.315,3.207,0.9,44400
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run04,screen,gpu-graphs,4,3,True,1,Neighbor search,1.458,14.845,4.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run04,screen,gpu-graphs,4,3,True,1,Launch PP GPU ops.,0.614,6.248,1.7,37801
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run04,screen,gpu-graphs,4,3,True,1,Force,0.013,0.132,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run04,screen,gpu-graphs,4,3,True,1,PME GPU mesh,0.551,5.607,1.6,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run04,screen,gpu-graphs,4,3,True,1,Wait Bonded GPU,0.041,0.42,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run04,screen,gpu-graphs,4,3,True,1,Wait GPU NB local,0.518,5.278,1.5,19201
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run04,screen,gpu-graphs,4,3,True,1,Wait GPU state copy,31.244,318.086,88.5,14405
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run04,screen,gpu-graphs,4,3,True,1,NB X/F buffer ops.,0.028,0.28,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run04,screen,gpu-graphs,4,3,True,1,Kinetic energy,0.396,4.032,1.1,12001
+RTX-5060-workstation,screen-gpu-graphs-4x3-mps1-r1,run04,screen,gpu-graphs,4,3,True,1,MD Graph,0.314,3.193,0.9,44400
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run01,screen,gpu-graphs,4,4,True,1,Neighbor search,1.282,17.407,3.6,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run01,screen,gpu-graphs,4,4,True,1,Launch PP GPU ops.,0.687,9.326,2.0,37801
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run01,screen,gpu-graphs,4,4,True,1,Force,0.014,0.185,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run01,screen,gpu-graphs,4,4,True,1,PME GPU mesh,0.617,8.378,1.8,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run01,screen,gpu-graphs,4,4,True,1,Wait Bonded GPU,0.034,0.462,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run01,screen,gpu-graphs,4,4,True,1,Wait GPU NB local,0.492,6.672,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run01,screen,gpu-graphs,4,4,True,1,Wait GPU state copy,29.885,405.666,85.0,14405
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run01,screen,gpu-graphs,4,4,True,1,NB X/F buffer ops.,0.078,1.054,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run01,screen,gpu-graphs,4,4,True,1,Kinetic energy,1.502,20.385,4.3,12001
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run01,screen,gpu-graphs,4,4,True,1,MD Graph,0.358,4.86,1.0,44400
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run02,screen,gpu-graphs,4,4,True,1,Neighbor search,1.289,17.5,3.6,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run02,screen,gpu-graphs,4,4,True,1,Launch PP GPU ops.,0.69,9.368,1.9,37801
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run02,screen,gpu-graphs,4,4,True,1,Force,0.04,0.549,0.1,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run02,screen,gpu-graphs,4,4,True,1,PME GPU mesh,0.626,8.495,1.8,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run02,screen,gpu-graphs,4,4,True,1,Wait Bonded GPU,0.038,0.516,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run02,screen,gpu-graphs,4,4,True,1,Wait GPU NB local,0.487,6.613,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run02,screen,gpu-graphs,4,4,True,1,Wait GPU state copy,29.979,406.942,84.7,14405
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run02,screen,gpu-graphs,4,4,True,1,NB X/F buffer ops.,0.111,1.512,0.3,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run02,screen,gpu-graphs,4,4,True,1,Kinetic energy,1.59,21.587,4.5,12001
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run02,screen,gpu-graphs,4,4,True,1,MD Graph,0.354,4.8,1.0,44400
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run03,screen,gpu-graphs,4,4,True,1,Neighbor search,1.275,17.313,3.6,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run03,screen,gpu-graphs,4,4,True,1,Launch PP GPU ops.,0.683,9.27,1.9,37801
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run03,screen,gpu-graphs,4,4,True,1,Force,0.017,0.227,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run03,screen,gpu-graphs,4,4,True,1,PME GPU mesh,0.617,8.37,1.7,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run03,screen,gpu-graphs,4,4,True,1,Wait Bonded GPU,0.041,0.558,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run03,screen,gpu-graphs,4,4,True,1,Wait GPU NB local,0.502,6.817,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run03,screen,gpu-graphs,4,4,True,1,Wait GPU state copy,29.969,406.811,84.8,14405
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run03,screen,gpu-graphs,4,4,True,1,NB X/F buffer ops.,0.079,1.066,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run03,screen,gpu-graphs,4,4,True,1,Kinetic energy,1.614,21.907,4.6,12001
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run03,screen,gpu-graphs,4,4,True,1,MD Graph,0.348,4.73,1.0,44400
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run04,screen,gpu-graphs,4,4,True,1,Neighbor search,1.258,17.075,3.6,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run04,screen,gpu-graphs,4,4,True,1,Launch PP GPU ops.,0.682,9.263,1.9,37801
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run04,screen,gpu-graphs,4,4,True,1,Force,0.014,0.184,0.0,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run04,screen,gpu-graphs,4,4,True,1,PME GPU mesh,0.616,8.36,1.8,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run04,screen,gpu-graphs,4,4,True,1,Wait Bonded GPU,0.038,0.521,0.1,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run04,screen,gpu-graphs,4,4,True,1,Wait GPU NB local,0.488,6.627,1.4,19201
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run04,screen,gpu-graphs,4,4,True,1,Wait GPU state copy,29.986,407.045,85.2,14405
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run04,screen,gpu-graphs,4,4,True,1,NB X/F buffer ops.,0.075,1.016,0.2,601
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run04,screen,gpu-graphs,4,4,True,1,Kinetic energy,1.498,20.336,4.3,12001
+RTX-5060-workstation,screen-gpu-graphs-4x4-mps1-r1,run04,screen,gpu-graphs,4,4,True,1,MD Graph,0.353,4.786,1.0,44400
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run01,confirm,gpu-graphs,4,2,True,1,Neighbor search,4.637,31.473,4.9,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run01,confirm,gpu-graphs,4,2,True,1,Launch PP GPU ops.,1.443,9.794,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run01,confirm,gpu-graphs,4,2,True,1,Force,0.031,0.214,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run01,confirm,gpu-graphs,4,2,True,1,PME GPU mesh,1.286,8.73,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run01,confirm,gpu-graphs,4,2,True,1,Wait Bonded GPU,0.111,0.75,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run01,confirm,gpu-graphs,4,2,True,1,Wait GPU NB local,1.341,9.101,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run01,confirm,gpu-graphs,4,2,True,1,Wait GPU state copy,82.998,563.327,87.9,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run01,confirm,gpu-graphs,4,2,True,1,NB X/F buffer ops.,0.086,0.585,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run01,confirm,gpu-graphs,4,2,True,1,Kinetic energy,1.351,9.17,1.4,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run01,confirm,gpu-graphs,4,2,True,1,MD Graph,0.747,5.067,0.8,118400
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run02,confirm,gpu-graphs,4,2,True,1,Neighbor search,4.669,31.691,4.9,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run02,confirm,gpu-graphs,4,2,True,1,Launch PP GPU ops.,1.455,9.877,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run02,confirm,gpu-graphs,4,2,True,1,Force,0.031,0.211,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run02,confirm,gpu-graphs,4,2,True,1,PME GPU mesh,1.291,8.764,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run02,confirm,gpu-graphs,4,2,True,1,Wait Bonded GPU,0.113,0.766,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run02,confirm,gpu-graphs,4,2,True,1,Wait GPU NB local,1.356,9.202,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run02,confirm,gpu-graphs,4,2,True,1,Wait GPU state copy,82.966,563.107,87.8,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run02,confirm,gpu-graphs,4,2,True,1,NB X/F buffer ops.,0.087,0.588,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run02,confirm,gpu-graphs,4,2,True,1,Kinetic energy,1.414,9.597,1.5,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run02,confirm,gpu-graphs,4,2,True,1,MD Graph,0.747,5.071,0.8,118400
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run03,confirm,gpu-graphs,4,2,True,1,Neighbor search,4.639,31.488,4.9,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run03,confirm,gpu-graphs,4,2,True,1,Launch PP GPU ops.,1.453,9.863,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run03,confirm,gpu-graphs,4,2,True,1,Force,0.032,0.22,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run03,confirm,gpu-graphs,4,2,True,1,PME GPU mesh,1.292,8.767,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run03,confirm,gpu-graphs,4,2,True,1,Wait Bonded GPU,0.112,0.761,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run03,confirm,gpu-graphs,4,2,True,1,Wait GPU NB local,1.342,9.106,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run03,confirm,gpu-graphs,4,2,True,1,Wait GPU state copy,83.042,563.625,87.9,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run03,confirm,gpu-graphs,4,2,True,1,NB X/F buffer ops.,0.087,0.59,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run03,confirm,gpu-graphs,4,2,True,1,Kinetic energy,1.357,9.208,1.4,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run03,confirm,gpu-graphs,4,2,True,1,MD Graph,0.748,5.074,0.8,118400
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run04,confirm,gpu-graphs,4,2,True,1,Neighbor search,4.669,31.692,4.9,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run04,confirm,gpu-graphs,4,2,True,1,Launch PP GPU ops.,1.441,9.778,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run04,confirm,gpu-graphs,4,2,True,1,Force,0.031,0.213,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run04,confirm,gpu-graphs,4,2,True,1,PME GPU mesh,1.286,8.728,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run04,confirm,gpu-graphs,4,2,True,1,Wait Bonded GPU,0.113,0.767,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run04,confirm,gpu-graphs,4,2,True,1,Wait GPU NB local,1.355,9.199,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run04,confirm,gpu-graphs,4,2,True,1,Wait GPU state copy,82.969,563.132,87.8,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run04,confirm,gpu-graphs,4,2,True,1,NB X/F buffer ops.,0.083,0.567,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run04,confirm,gpu-graphs,4,2,True,1,Kinetic energy,1.406,9.545,1.5,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r1,run04,confirm,gpu-graphs,4,2,True,1,MD Graph,0.748,5.08,0.8,118400
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run01,confirm,auto,4,1,True,1,Neighbor search,8.228,27.922,9.1,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run01,confirm,auto,4,1,True,1,Launch PP GPU ops.,3.982,13.512,4.4,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run01,confirm,auto,4,1,True,1,Force,24.599,83.479,27.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run01,confirm,auto,4,1,True,1,PME GPU mesh,3.475,11.794,3.8,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run01,confirm,auto,4,1,True,1,Wait GPU NB local,0.189,0.641,0.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run01,confirm,auto,4,1,True,1,Wait GPU state copy,46.561,158.009,51.5,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run01,confirm,auto,4,1,True,1,NB X/F buffer ops.,0.16,0.545,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run01,confirm,auto,4,1,True,1,Kinetic energy,2.61,8.859,2.9,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run02,confirm,auto,4,1,True,1,Neighbor search,8.175,27.744,9.0,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run02,confirm,auto,4,1,True,1,Launch PP GPU ops.,4.021,13.644,4.4,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run02,confirm,auto,4,1,True,1,Force,24.512,83.185,27.1,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run02,confirm,auto,4,1,True,1,PME GPU mesh,3.494,11.858,3.9,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run02,confirm,auto,4,1,True,1,Wait GPU NB local,0.212,0.719,0.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run02,confirm,auto,4,1,True,1,Wait GPU state copy,46.582,158.08,51.5,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run02,confirm,auto,4,1,True,1,NB X/F buffer ops.,0.155,0.525,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run02,confirm,auto,4,1,True,1,Kinetic energy,2.609,8.853,2.9,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run03,confirm,auto,4,1,True,1,Neighbor search,8.205,27.843,9.1,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run03,confirm,auto,4,1,True,1,Launch PP GPU ops.,3.97,13.473,4.4,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run03,confirm,auto,4,1,True,1,Force,24.585,83.433,27.1,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run03,confirm,auto,4,1,True,1,PME GPU mesh,3.467,11.765,3.8,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run03,confirm,auto,4,1,True,1,Wait GPU NB local,0.172,0.584,0.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run03,confirm,auto,4,1,True,1,Wait GPU state copy,46.85,158.99,51.7,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run03,confirm,auto,4,1,True,1,NB X/F buffer ops.,0.156,0.53,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run03,confirm,auto,4,1,True,1,Kinetic energy,2.612,8.865,2.9,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run04,confirm,auto,4,1,True,1,Neighbor search,8.16,27.693,9.0,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run04,confirm,auto,4,1,True,1,Launch PP GPU ops.,3.994,13.554,4.4,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run04,confirm,auto,4,1,True,1,Force,24.608,83.509,27.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run04,confirm,auto,4,1,True,1,PME GPU mesh,3.471,11.779,3.8,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run04,confirm,auto,4,1,True,1,Wait GPU NB local,0.215,0.73,0.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run04,confirm,auto,4,1,True,1,Wait GPU state copy,46.66,158.346,51.6,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run04,confirm,auto,4,1,True,1,NB X/F buffer ops.,0.151,0.512,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r1,run04,confirm,auto,4,1,True,1,Kinetic energy,2.61,8.856,2.9,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run01,confirm,auto,4,4,True,1,Neighbor search,3.354,45.524,3.8,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run01,confirm,auto,4,4,True,1,Launch PP GPU ops.,5.543,75.237,6.3,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run01,confirm,auto,4,4,True,1,Force,11.577,157.147,13.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run01,confirm,auto,4,4,True,1,PME GPU mesh,4.773,64.785,5.4,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run01,confirm,auto,4,4,True,1,Wait GPU NB local,0.937,12.715,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run01,confirm,auto,4,4,True,1,Wait GPU state copy,60.756,824.729,68.5,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run01,confirm,auto,4,4,True,1,NB X/F buffer ops.,0.074,1.001,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run01,confirm,auto,4,4,True,1,Kinetic energy,1.017,13.807,1.1,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run02,confirm,auto,4,4,True,1,Neighbor search,3.402,46.185,3.8,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run02,confirm,auto,4,4,True,1,Launch PP GPU ops.,5.605,76.079,6.3,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run02,confirm,auto,4,4,True,1,Force,11.43,155.16,12.9,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run02,confirm,auto,4,4,True,1,PME GPU mesh,4.865,66.038,5.5,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run02,confirm,auto,4,4,True,1,Wait GPU NB local,0.955,12.968,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run02,confirm,auto,4,4,True,1,Wait GPU state copy,60.438,820.418,68.3,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run02,confirm,auto,4,4,True,1,NB X/F buffer ops.,0.068,0.917,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run02,confirm,auto,4,4,True,1,Kinetic energy,1.036,14.067,1.2,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run03,confirm,auto,4,4,True,1,Neighbor search,3.411,46.3,3.8,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run03,confirm,auto,4,4,True,1,Launch PP GPU ops.,5.728,77.76,6.4,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run03,confirm,auto,4,4,True,1,Force,11.553,156.831,13.0,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run03,confirm,auto,4,4,True,1,PME GPU mesh,4.917,66.751,5.5,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run03,confirm,auto,4,4,True,1,Wait GPU NB local,0.929,12.606,1.0,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run03,confirm,auto,4,4,True,1,Wait GPU state copy,60.633,823.059,68.3,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run03,confirm,auto,4,4,True,1,NB X/F buffer ops.,0.064,0.873,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run03,confirm,auto,4,4,True,1,Kinetic energy,0.934,12.68,1.1,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run04,confirm,auto,4,4,True,1,Neighbor search,3.367,45.702,3.8,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run04,confirm,auto,4,4,True,1,Launch PP GPU ops.,5.704,77.432,6.5,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run04,confirm,auto,4,4,True,1,Force,10.633,144.341,12.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run04,confirm,auto,4,4,True,1,PME GPU mesh,4.902,66.54,5.6,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run04,confirm,auto,4,4,True,1,Wait GPU NB local,0.937,12.725,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run04,confirm,auto,4,4,True,1,Wait GPU state copy,60.69,823.828,69.0,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run04,confirm,auto,4,4,True,1,NB X/F buffer ops.,0.073,0.998,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r1,run04,confirm,auto,4,4,True,1,Kinetic energy,0.932,12.652,1.1,32001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r1,run01,confirm,auto,1,1,False,1,Neighbor search,7.937,26.937,16.9,1601
+RTX-5060-workstation,confirm-auto-1x1-mps0-r1,run01,confirm,auto,1,1,False,1,Launch PP GPU ops.,3.621,12.287,7.7,318401
+RTX-5060-workstation,confirm-auto-1x1-mps0-r1,run01,confirm,auto,1,1,False,1,Force,23.992,81.42,51.0,160001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r1,run01,confirm,auto,1,1,False,1,PME GPU mesh,3.33,11.3,7.1,160001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r1,run01,confirm,auto,1,1,False,1,Wait GPU NB local,0.011,0.039,0.0,160001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r1,run01,confirm,auto,1,1,False,1,Wait GPU state copy,5.096,17.295,10.8,355205
+RTX-5060-workstation,confirm-auto-1x1-mps0-r1,run01,confirm,auto,1,1,False,1,NB X/F buffer ops.,0.152,0.517,0.3,1601
+RTX-5060-workstation,confirm-auto-1x1-mps0-r1,run01,confirm,auto,1,1,False,1,Kinetic energy,2.377,8.068,5.1,32001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r1,run01,confirm,auto,1,8,False,1,Neighbor search,1.361,36.955,4.7,1601
+RTX-5060-workstation,confirm-auto-1x8-mps0-r1,run01,confirm,auto,1,8,False,1,Launch PP GPU ops.,3.548,96.316,12.2,318401
+RTX-5060-workstation,confirm-auto-1x8-mps0-r1,run01,confirm,auto,1,8,False,1,Force,3.998,108.531,13.8,160001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r1,run01,confirm,auto,1,8,False,1,PME GPU mesh,3.416,92.748,11.8,160001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r1,run01,confirm,auto,1,8,False,1,Wait GPU NB local,0.332,9.01,1.1,160001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r1,run01,confirm,auto,1,8,False,1,Wait GPU state copy,15.625,424.206,53.8,355205
+RTX-5060-workstation,confirm-auto-1x8-mps0-r1,run01,confirm,auto,1,8,False,1,NB X/F buffer ops.,0.028,0.748,0.1,1601
+RTX-5060-workstation,confirm-auto-1x8-mps0-r1,run01,confirm,auto,1,8,False,1,Kinetic energy,0.384,10.422,1.3,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run01,confirm,auto,4,4,True,2,Neighbor search,3.41,46.295,3.9,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run01,confirm,auto,4,4,True,2,Launch PP GPU ops.,5.954,80.818,6.8,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run01,confirm,auto,4,4,True,2,Force,11.444,155.348,13.0,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run01,confirm,auto,4,4,True,2,PME GPU mesh,5.063,68.726,5.7,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run01,confirm,auto,4,4,True,2,Wait GPU NB local,0.932,12.656,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run01,confirm,auto,4,4,True,2,Wait GPU state copy,59.559,808.479,67.6,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run01,confirm,auto,4,4,True,2,NB X/F buffer ops.,0.064,0.87,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run01,confirm,auto,4,4,True,2,Kinetic energy,1.003,13.616,1.1,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run02,confirm,auto,4,4,True,2,Neighbor search,3.261,44.262,3.7,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run02,confirm,auto,4,4,True,2,Launch PP GPU ops.,5.736,77.864,6.5,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run02,confirm,auto,4,4,True,2,Force,11.78,159.908,13.3,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run02,confirm,auto,4,4,True,2,PME GPU mesh,4.9,66.516,5.5,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run02,confirm,auto,4,4,True,2,Wait GPU NB local,0.953,12.94,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run02,confirm,auto,4,4,True,2,Wait GPU state copy,60.366,819.44,68.0,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run02,confirm,auto,4,4,True,2,NB X/F buffer ops.,0.081,1.098,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run02,confirm,auto,4,4,True,2,Kinetic energy,1.037,14.082,1.2,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run03,confirm,auto,4,4,True,2,Neighbor search,3.397,46.114,3.9,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run03,confirm,auto,4,4,True,2,Launch PP GPU ops.,5.982,81.204,6.8,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run03,confirm,auto,4,4,True,2,Force,11.555,156.853,13.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run03,confirm,auto,4,4,True,2,PME GPU mesh,5.117,69.463,5.8,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run03,confirm,auto,4,4,True,2,Wait GPU NB local,0.959,13.024,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run03,confirm,auto,4,4,True,2,Wait GPU state copy,59.182,803.369,67.2,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run03,confirm,auto,4,4,True,2,NB X/F buffer ops.,0.067,0.914,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run03,confirm,auto,4,4,True,2,Kinetic energy,1.02,13.847,1.2,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run04,confirm,auto,4,4,True,2,Neighbor search,3.409,46.273,3.8,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run04,confirm,auto,4,4,True,2,Launch PP GPU ops.,5.461,74.131,6.2,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run04,confirm,auto,4,4,True,2,Force,11.702,158.852,13.2,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run04,confirm,auto,4,4,True,2,PME GPU mesh,4.73,64.208,5.3,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run04,confirm,auto,4,4,True,2,Wait GPU NB local,0.965,13.098,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run04,confirm,auto,4,4,True,2,Wait GPU state copy,60.762,824.814,68.5,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run04,confirm,auto,4,4,True,2,NB X/F buffer ops.,0.07,0.948,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r2,run04,confirm,auto,4,4,True,2,Kinetic energy,0.976,13.244,1.1,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run01,confirm,gpu-graphs,4,2,True,2,Neighbor search,4.608,31.275,4.9,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run01,confirm,gpu-graphs,4,2,True,2,Launch PP GPU ops.,1.433,9.724,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run01,confirm,gpu-graphs,4,2,True,2,Force,0.033,0.227,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run01,confirm,gpu-graphs,4,2,True,2,PME GPU mesh,1.277,8.668,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run01,confirm,gpu-graphs,4,2,True,2,Wait Bonded GPU,0.107,0.724,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run01,confirm,gpu-graphs,4,2,True,2,Wait GPU NB local,1.359,9.222,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run01,confirm,gpu-graphs,4,2,True,2,Wait GPU state copy,80.783,548.295,85.5,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run01,confirm,gpu-graphs,4,2,True,2,NB X/F buffer ops.,0.083,0.564,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run01,confirm,gpu-graphs,4,2,True,2,Kinetic energy,3.726,25.286,3.9,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run01,confirm,gpu-graphs,4,2,True,2,MD Graph,0.741,5.03,0.8,118400
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run02,confirm,gpu-graphs,4,2,True,2,Neighbor search,4.658,31.613,5.0,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run02,confirm,gpu-graphs,4,2,True,2,Launch PP GPU ops.,1.439,9.764,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run02,confirm,gpu-graphs,4,2,True,2,Force,0.032,0.214,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run02,confirm,gpu-graphs,4,2,True,2,PME GPU mesh,1.283,8.707,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run02,confirm,gpu-graphs,4,2,True,2,Wait Bonded GPU,0.105,0.713,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run02,confirm,gpu-graphs,4,2,True,2,Wait GPU NB local,1.367,9.276,1.5,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run02,confirm,gpu-graphs,4,2,True,2,Wait GPU state copy,82.385,559.164,87.8,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run02,confirm,gpu-graphs,4,2,True,2,NB X/F buffer ops.,0.085,0.576,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run02,confirm,gpu-graphs,4,2,True,2,Kinetic energy,1.356,9.203,1.4,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run02,confirm,gpu-graphs,4,2,True,2,MD Graph,0.745,5.057,0.8,118400
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run03,confirm,gpu-graphs,4,2,True,2,Neighbor search,4.662,31.64,5.0,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run03,confirm,gpu-graphs,4,2,True,2,Launch PP GPU ops.,1.446,9.811,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run03,confirm,gpu-graphs,4,2,True,2,Force,0.032,0.215,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run03,confirm,gpu-graphs,4,2,True,2,PME GPU mesh,1.295,8.789,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run03,confirm,gpu-graphs,4,2,True,2,Wait Bonded GPU,0.11,0.747,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run03,confirm,gpu-graphs,4,2,True,2,Wait GPU NB local,1.329,9.022,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run03,confirm,gpu-graphs,4,2,True,2,Wait GPU state copy,82.641,560.906,87.9,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run03,confirm,gpu-graphs,4,2,True,2,NB X/F buffer ops.,0.087,0.589,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run03,confirm,gpu-graphs,4,2,True,2,Kinetic energy,1.35,9.16,1.4,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run03,confirm,gpu-graphs,4,2,True,2,MD Graph,0.753,5.108,0.8,118400
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run04,confirm,gpu-graphs,4,2,True,2,Neighbor search,4.674,31.726,5.0,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run04,confirm,gpu-graphs,4,2,True,2,Launch PP GPU ops.,1.445,9.81,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run04,confirm,gpu-graphs,4,2,True,2,Force,0.032,0.216,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run04,confirm,gpu-graphs,4,2,True,2,PME GPU mesh,1.295,8.786,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run04,confirm,gpu-graphs,4,2,True,2,Wait Bonded GPU,0.113,0.764,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run04,confirm,gpu-graphs,4,2,True,2,Wait GPU NB local,1.342,9.111,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run04,confirm,gpu-graphs,4,2,True,2,Wait GPU state copy,82.549,560.279,87.8,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run04,confirm,gpu-graphs,4,2,True,2,NB X/F buffer ops.,0.087,0.593,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run04,confirm,gpu-graphs,4,2,True,2,Kinetic energy,1.404,9.532,1.5,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r2,run04,confirm,gpu-graphs,4,2,True,2,MD Graph,0.748,5.079,0.8,118400
+RTX-5060-workstation,confirm-auto-1x8-mps0-r2,run01,confirm,auto,1,8,False,2,Neighbor search,1.37,37.188,4.7,1601
+RTX-5060-workstation,confirm-auto-1x8-mps0-r2,run01,confirm,auto,1,8,False,2,Launch PP GPU ops.,3.562,96.711,12.3,318401
+RTX-5060-workstation,confirm-auto-1x8-mps0-r2,run01,confirm,auto,1,8,False,2,Force,4.035,109.538,13.9,160001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r2,run01,confirm,auto,1,8,False,2,PME GPU mesh,3.386,91.921,11.6,160001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r2,run01,confirm,auto,1,8,False,2,Wait GPU NB local,0.332,9.008,1.1,160001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r2,run01,confirm,auto,1,8,False,2,Wait GPU state copy,15.605,423.647,53.7,355205
+RTX-5060-workstation,confirm-auto-1x8-mps0-r2,run01,confirm,auto,1,8,False,2,NB X/F buffer ops.,0.029,0.789,0.1,1601
+RTX-5060-workstation,confirm-auto-1x8-mps0-r2,run01,confirm,auto,1,8,False,2,Kinetic energy,0.361,9.808,1.2,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run01,confirm,auto,4,1,True,2,Neighbor search,8.144,27.636,9.1,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run01,confirm,auto,4,1,True,2,Launch PP GPU ops.,3.961,13.443,4.4,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run01,confirm,auto,4,1,True,2,Force,24.547,83.305,27.4,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run01,confirm,auto,4,1,True,2,PME GPU mesh,3.481,11.812,3.9,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run01,confirm,auto,4,1,True,2,Wait GPU NB local,0.207,0.702,0.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run01,confirm,auto,4,1,True,2,Wait GPU state copy,46.126,156.534,51.4,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run01,confirm,auto,4,1,True,2,NB X/F buffer ops.,0.154,0.521,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run01,confirm,auto,4,1,True,2,Kinetic energy,2.436,8.267,2.7,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run02,confirm,auto,4,1,True,2,Neighbor search,8.249,27.996,9.1,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run02,confirm,auto,4,1,True,2,Launch PP GPU ops.,4.06,13.777,4.5,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run02,confirm,auto,4,1,True,2,Force,24.611,83.52,27.3,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run02,confirm,auto,4,1,True,2,PME GPU mesh,3.504,11.891,3.9,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run02,confirm,auto,4,1,True,2,Wait GPU NB local,0.189,0.642,0.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run02,confirm,auto,4,1,True,2,Wait GPU state copy,46.288,157.085,51.3,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run02,confirm,auto,4,1,True,2,NB X/F buffer ops.,0.16,0.541,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run02,confirm,auto,4,1,True,2,Kinetic energy,2.613,8.868,2.9,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run03,confirm,auto,4,1,True,2,Neighbor search,8.162,27.697,9.0,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run03,confirm,auto,4,1,True,2,Launch PP GPU ops.,4.0,13.574,4.4,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run03,confirm,auto,4,1,True,2,Force,24.558,83.341,27.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run03,confirm,auto,4,1,True,2,PME GPU mesh,3.499,11.874,3.9,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run03,confirm,auto,4,1,True,2,Wait GPU NB local,0.183,0.621,0.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run03,confirm,auto,4,1,True,2,Wait GPU state copy,46.563,158.018,51.5,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run03,confirm,auto,4,1,True,2,NB X/F buffer ops.,0.156,0.531,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run03,confirm,auto,4,1,True,2,Kinetic energy,2.617,8.881,2.9,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run04,confirm,auto,4,1,True,2,Neighbor search,8.201,27.831,9.1,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run04,confirm,auto,4,1,True,2,Launch PP GPU ops.,3.992,13.547,4.4,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run04,confirm,auto,4,1,True,2,Force,24.609,83.513,27.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run04,confirm,auto,4,1,True,2,PME GPU mesh,3.483,11.819,3.9,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run04,confirm,auto,4,1,True,2,Wait GPU NB local,0.2,0.68,0.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run04,confirm,auto,4,1,True,2,Wait GPU state copy,46.683,158.423,51.6,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run04,confirm,auto,4,1,True,2,NB X/F buffer ops.,0.16,0.541,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r2,run04,confirm,auto,4,1,True,2,Kinetic energy,2.437,8.269,2.7,32001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r2,run01,confirm,auto,1,1,False,2,Neighbor search,7.882,26.748,16.8,1601
+RTX-5060-workstation,confirm-auto-1x1-mps0-r2,run01,confirm,auto,1,1,False,2,Launch PP GPU ops.,3.622,12.292,7.7,318401
+RTX-5060-workstation,confirm-auto-1x1-mps0-r2,run01,confirm,auto,1,1,False,2,Force,23.773,80.676,50.6,160001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r2,run01,confirm,auto,1,1,False,2,PME GPU mesh,3.329,11.297,7.1,160001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r2,run01,confirm,auto,1,1,False,2,Wait GPU NB local,0.012,0.039,0.0,160001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r2,run01,confirm,auto,1,1,False,2,Wait GPU state copy,5.088,17.268,10.8,355205
+RTX-5060-workstation,confirm-auto-1x1-mps0-r2,run01,confirm,auto,1,1,False,2,NB X/F buffer ops.,0.152,0.518,0.3,1601
+RTX-5060-workstation,confirm-auto-1x1-mps0-r2,run01,confirm,auto,1,1,False,2,Kinetic energy,2.539,8.616,5.4,32001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r3,run01,confirm,auto,1,8,False,3,Neighbor search,1.356,36.813,4.7,1601
+RTX-5060-workstation,confirm-auto-1x8-mps0-r3,run01,confirm,auto,1,8,False,3,Launch PP GPU ops.,3.56,96.643,12.3,318401
+RTX-5060-workstation,confirm-auto-1x8-mps0-r3,run01,confirm,auto,1,8,False,3,Force,3.95,107.248,13.6,160001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r3,run01,confirm,auto,1,8,False,3,PME GPU mesh,3.395,92.16,11.7,160001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r3,run01,confirm,auto,1,8,False,3,Wait GPU NB local,0.335,9.085,1.2,160001
+RTX-5060-workstation,confirm-auto-1x8-mps0-r3,run01,confirm,auto,1,8,False,3,Wait GPU state copy,15.652,424.94,54.0,355205
+RTX-5060-workstation,confirm-auto-1x8-mps0-r3,run01,confirm,auto,1,8,False,3,NB X/F buffer ops.,0.028,0.754,0.1,1601
+RTX-5060-workstation,confirm-auto-1x8-mps0-r3,run01,confirm,auto,1,8,False,3,Kinetic energy,0.353,9.578,1.2,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run01,confirm,auto,4,1,True,3,Neighbor search,8.139,27.619,9.0,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run01,confirm,auto,4,1,True,3,Launch PP GPU ops.,3.995,13.559,4.4,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run01,confirm,auto,4,1,True,3,Force,24.472,83.048,27.1,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run01,confirm,auto,4,1,True,3,PME GPU mesh,3.451,11.711,3.8,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run01,confirm,auto,4,1,True,3,Wait GPU NB local,0.236,0.801,0.3,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run01,confirm,auto,4,1,True,3,Wait GPU state copy,46.543,157.949,51.6,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run01,confirm,auto,4,1,True,3,NB X/F buffer ops.,0.16,0.541,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run01,confirm,auto,4,1,True,3,Kinetic energy,2.594,8.802,2.9,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run02,confirm,auto,4,1,True,3,Neighbor search,8.134,27.604,9.0,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run02,confirm,auto,4,1,True,3,Launch PP GPU ops.,4.019,13.639,4.5,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run02,confirm,auto,4,1,True,3,Force,24.973,84.75,27.8,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run02,confirm,auto,4,1,True,3,PME GPU mesh,3.469,11.773,3.9,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run02,confirm,auto,4,1,True,3,Wait GPU NB local,0.228,0.773,0.3,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run02,confirm,auto,4,1,True,3,Wait GPU state copy,45.729,155.186,50.8,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run02,confirm,auto,4,1,True,3,NB X/F buffer ops.,0.16,0.541,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run02,confirm,auto,4,1,True,3,Kinetic energy,2.594,8.803,2.9,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run03,confirm,auto,4,1,True,3,Neighbor search,8.126,27.576,9.0,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run03,confirm,auto,4,1,True,3,Launch PP GPU ops.,3.966,13.46,4.4,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run03,confirm,auto,4,1,True,3,Force,24.417,82.863,27.0,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run03,confirm,auto,4,1,True,3,PME GPU mesh,3.457,11.731,3.8,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run03,confirm,auto,4,1,True,3,Wait GPU NB local,0.196,0.666,0.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run03,confirm,auto,4,1,True,3,Wait GPU state copy,46.821,158.892,51.8,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run03,confirm,auto,4,1,True,3,NB X/F buffer ops.,0.157,0.534,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run03,confirm,auto,4,1,True,3,Kinetic energy,2.593,8.801,2.9,32001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run04,confirm,auto,4,1,True,3,Neighbor search,8.099,27.486,9.0,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run04,confirm,auto,4,1,True,3,Launch PP GPU ops.,3.984,13.521,4.4,318401
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run04,confirm,auto,4,1,True,3,Force,24.44,82.941,27.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run04,confirm,auto,4,1,True,3,PME GPU mesh,3.486,11.831,3.9,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run04,confirm,auto,4,1,True,3,Wait GPU NB local,0.214,0.727,0.2,160001
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run04,confirm,auto,4,1,True,3,Wait GPU state copy,46.36,157.327,51.6,355205
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run04,confirm,auto,4,1,True,3,NB X/F buffer ops.,0.157,0.532,0.2,1601
+RTX-5060-workstation,confirm-auto-4x1-mps1-r3,run04,confirm,auto,4,1,True,3,Kinetic energy,2.426,8.231,2.7,32001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r3,run01,confirm,auto,1,1,False,3,Neighbor search,7.919,26.873,16.8,1601
+RTX-5060-workstation,confirm-auto-1x1-mps0-r3,run01,confirm,auto,1,1,False,3,Launch PP GPU ops.,3.615,12.268,7.7,318401
+RTX-5060-workstation,confirm-auto-1x1-mps0-r3,run01,confirm,auto,1,1,False,3,Force,23.854,80.951,50.6,160001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r3,run01,confirm,auto,1,1,False,3,PME GPU mesh,3.338,11.329,7.1,160001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r3,run01,confirm,auto,1,1,False,3,Wait GPU NB local,0.011,0.038,0.0,160001
+RTX-5060-workstation,confirm-auto-1x1-mps0-r3,run01,confirm,auto,1,1,False,3,Wait GPU state copy,5.096,17.294,10.8,355205
+RTX-5060-workstation,confirm-auto-1x1-mps0-r3,run01,confirm,auto,1,1,False,3,NB X/F buffer ops.,0.153,0.518,0.3,1601
+RTX-5060-workstation,confirm-auto-1x1-mps0-r3,run01,confirm,auto,1,1,False,3,Kinetic energy,2.543,8.631,5.4,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run01,confirm,gpu-graphs,4,2,True,3,Neighbor search,4.549,30.876,4.8,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run01,confirm,gpu-graphs,4,2,True,3,Launch PP GPU ops.,1.422,9.655,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run01,confirm,gpu-graphs,4,2,True,3,Force,0.031,0.213,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run01,confirm,gpu-graphs,4,2,True,3,PME GPU mesh,1.285,8.719,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run01,confirm,gpu-graphs,4,2,True,3,Wait Bonded GPU,0.108,0.731,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run01,confirm,gpu-graphs,4,2,True,3,Wait GPU NB local,1.38,9.367,1.5,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run01,confirm,gpu-graphs,4,2,True,3,Wait GPU state copy,82.839,562.245,88.0,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run01,confirm,gpu-graphs,4,2,True,3,NB X/F buffer ops.,0.084,0.572,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run01,confirm,gpu-graphs,4,2,True,3,Kinetic energy,1.39,9.432,1.5,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run01,confirm,gpu-graphs,4,2,True,3,MD Graph,0.738,5.012,0.8,118400
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run02,confirm,gpu-graphs,4,2,True,3,Neighbor search,4.625,31.39,4.9,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run02,confirm,gpu-graphs,4,2,True,3,Launch PP GPU ops.,1.441,9.782,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run02,confirm,gpu-graphs,4,2,True,3,Force,0.03,0.202,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run02,confirm,gpu-graphs,4,2,True,3,PME GPU mesh,1.285,8.725,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run02,confirm,gpu-graphs,4,2,True,3,Wait Bonded GPU,0.109,0.74,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run02,confirm,gpu-graphs,4,2,True,3,Wait GPU NB local,1.38,9.369,1.5,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run02,confirm,gpu-graphs,4,2,True,3,Wait GPU state copy,82.842,562.267,87.9,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run02,confirm,gpu-graphs,4,2,True,3,NB X/F buffer ops.,0.086,0.583,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run02,confirm,gpu-graphs,4,2,True,3,Kinetic energy,1.388,9.42,1.5,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run02,confirm,gpu-graphs,4,2,True,3,MD Graph,0.741,5.026,0.8,118400
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run03,confirm,gpu-graphs,4,2,True,3,Neighbor search,4.623,31.377,4.9,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run03,confirm,gpu-graphs,4,2,True,3,Launch PP GPU ops.,1.435,9.737,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run03,confirm,gpu-graphs,4,2,True,3,Force,0.029,0.2,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run03,confirm,gpu-graphs,4,2,True,3,PME GPU mesh,1.268,8.606,1.3,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run03,confirm,gpu-graphs,4,2,True,3,Wait Bonded GPU,0.115,0.779,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run03,confirm,gpu-graphs,4,2,True,3,Wait GPU NB local,1.373,9.321,1.5,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run03,confirm,gpu-graphs,4,2,True,3,Wait GPU state copy,82.7,561.307,87.9,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run03,confirm,gpu-graphs,4,2,True,3,NB X/F buffer ops.,0.086,0.583,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run03,confirm,gpu-graphs,4,2,True,3,Kinetic energy,1.339,9.088,1.4,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run03,confirm,gpu-graphs,4,2,True,3,MD Graph,0.734,4.981,0.8,118400
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run04,confirm,gpu-graphs,4,2,True,3,Neighbor search,4.64,31.491,4.9,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run04,confirm,gpu-graphs,4,2,True,3,Launch PP GPU ops.,1.436,9.747,1.5,100801
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run04,confirm,gpu-graphs,4,2,True,3,Force,0.03,0.207,0.0,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run04,confirm,gpu-graphs,4,2,True,3,PME GPU mesh,1.275,8.656,1.4,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run04,confirm,gpu-graphs,4,2,True,3,Wait Bonded GPU,0.111,0.753,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run04,confirm,gpu-graphs,4,2,True,3,Wait GPU NB local,1.386,9.407,1.5,51201
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run04,confirm,gpu-graphs,4,2,True,3,Wait GPU state copy,82.686,561.208,87.9,38405
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run04,confirm,gpu-graphs,4,2,True,3,NB X/F buffer ops.,0.084,0.573,0.1,1601
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run04,confirm,gpu-graphs,4,2,True,3,Kinetic energy,1.386,9.409,1.5,32001
+RTX-5060-workstation,confirm-gpu-graphs-4x2-mps1-r3,run04,confirm,gpu-graphs,4,2,True,3,MD Graph,0.738,5.011,0.8,118400
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run01,confirm,auto,4,4,True,3,Neighbor search,3.407,46.246,3.9,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run01,confirm,auto,4,4,True,3,Launch PP GPU ops.,5.526,75.015,6.3,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run01,confirm,auto,4,4,True,3,Force,11.317,153.626,12.9,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run01,confirm,auto,4,4,True,3,PME GPU mesh,4.768,64.717,5.4,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run01,confirm,auto,4,4,True,3,Wait GPU NB local,0.992,13.466,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run01,confirm,auto,4,4,True,3,Wait GPU state copy,60.376,819.569,68.6,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run01,confirm,auto,4,4,True,3,NB X/F buffer ops.,0.081,1.102,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run01,confirm,auto,4,4,True,3,Kinetic energy,0.98,13.307,1.1,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run02,confirm,auto,4,4,True,3,Neighbor search,3.438,46.67,3.9,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run02,confirm,auto,4,4,True,3,Launch PP GPU ops.,5.491,74.533,6.2,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run02,confirm,auto,4,4,True,3,Force,12.448,168.97,14.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run02,confirm,auto,4,4,True,3,PME GPU mesh,4.745,64.417,5.4,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run02,confirm,auto,4,4,True,3,Wait GPU NB local,0.943,12.807,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run02,confirm,auto,4,4,True,3,Wait GPU state copy,59.66,809.85,67.4,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run02,confirm,auto,4,4,True,3,NB X/F buffer ops.,0.078,1.062,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run02,confirm,auto,4,4,True,3,Kinetic energy,1.126,15.29,1.3,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run03,confirm,auto,4,4,True,3,Neighbor search,3.299,44.776,3.8,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run03,confirm,auto,4,4,True,3,Launch PP GPU ops.,5.648,76.663,6.4,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run03,confirm,auto,4,4,True,3,Force,10.53,142.933,12.0,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run03,confirm,auto,4,4,True,3,PME GPU mesh,4.853,65.875,5.5,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run03,confirm,auto,4,4,True,3,Wait GPU NB local,0.964,13.085,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run03,confirm,auto,4,4,True,3,Wait GPU state copy,60.74,824.51,69.3,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run03,confirm,auto,4,4,True,3,NB X/F buffer ops.,0.065,0.881,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run03,confirm,auto,4,4,True,3,Kinetic energy,0.892,12.105,1.0,32001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run04,confirm,auto,4,4,True,3,Neighbor search,3.404,46.204,3.9,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run04,confirm,auto,4,4,True,3,Launch PP GPU ops.,5.7,77.38,6.5,318401
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run04,confirm,auto,4,4,True,3,Force,11.784,159.965,13.3,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run04,confirm,auto,4,4,True,3,PME GPU mesh,4.9,66.516,5.5,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run04,confirm,auto,4,4,True,3,Wait GPU NB local,0.949,12.887,1.1,160001
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run04,confirm,auto,4,4,True,3,Wait GPU state copy,59.889,812.959,67.8,355205
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run04,confirm,auto,4,4,True,3,NB X/F buffer ops.,0.076,1.029,0.1,1601
+RTX-5060-workstation,confirm-auto-4x4-mps1-r3,run04,confirm,auto,4,4,True,3,Kinetic energy,0.971,13.177,1.1,32001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run01,mps-control,auto,4,4,False,1,Neighbor search,1.315,17.854,2.6,601
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run01,mps-control,auto,4,4,False,1,Launch PP GPU ops.,3.231,43.862,6.4,119401
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run01,mps-control,auto,4,4,False,1,Force,4.839,65.693,9.5,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run01,mps-control,auto,4,4,False,1,PME GPU mesh,1.979,26.859,3.9,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run01,mps-control,auto,4,4,False,1,Wait GPU NB local,1.072,14.557,2.1,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run01,mps-control,auto,4,4,False,1,Wait GPU state copy,37.387,507.51,73.8,133205
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run01,mps-control,auto,4,4,False,1,NB X/F buffer ops.,0.038,0.521,0.1,601
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run01,mps-control,auto,4,4,False,1,Kinetic energy,0.473,6.42,0.9,12001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run02,mps-control,auto,4,4,False,1,Neighbor search,1.314,17.835,2.6,601
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run02,mps-control,auto,4,4,False,1,Launch PP GPU ops.,3.225,43.778,6.4,119401
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run02,mps-control,auto,4,4,False,1,Force,4.48,60.82,8.9,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run02,mps-control,auto,4,4,False,1,PME GPU mesh,2.011,27.303,4.0,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run02,mps-control,auto,4,4,False,1,Wait GPU NB local,1.059,14.371,2.1,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run02,mps-control,auto,4,4,False,1,Wait GPU state copy,37.755,512.506,74.6,133205
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run02,mps-control,auto,4,4,False,1,NB X/F buffer ops.,0.034,0.456,0.1,601
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run02,mps-control,auto,4,4,False,1,Kinetic energy,0.428,5.812,0.8,12001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run03,mps-control,auto,4,4,False,1,Neighbor search,1.265,17.175,2.5,601
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run03,mps-control,auto,4,4,False,1,Launch PP GPU ops.,3.467,47.056,6.8,119401
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run03,mps-control,auto,4,4,False,1,Force,4.871,66.117,9.6,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run03,mps-control,auto,4,4,False,1,PME GPU mesh,2.108,28.617,4.2,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run03,mps-control,auto,4,4,False,1,Wait GPU NB local,1.07,14.527,2.1,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run03,mps-control,auto,4,4,False,1,Wait GPU state copy,37.134,504.079,73.2,133205
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run03,mps-control,auto,4,4,False,1,NB X/F buffer ops.,0.025,0.34,0.0,601
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run03,mps-control,auto,4,4,False,1,Kinetic energy,0.43,5.834,0.8,12001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run04,mps-control,auto,4,4,False,1,Neighbor search,1.266,17.183,2.5,601
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run04,mps-control,auto,4,4,False,1,Launch PP GPU ops.,3.484,47.294,7.0,119401
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run04,mps-control,auto,4,4,False,1,Force,4.092,55.55,8.2,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run04,mps-control,auto,4,4,False,1,PME GPU mesh,2.117,28.742,4.2,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run04,mps-control,auto,4,4,False,1,Wait GPU NB local,1.055,14.315,2.1,60001
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run04,mps-control,auto,4,4,False,1,Wait GPU state copy,37.312,506.491,74.6,133205
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run04,mps-control,auto,4,4,False,1,NB X/F buffer ops.,0.028,0.385,0.1,601
+RTX-5060-workstation,mps-control-auto-4x4-mps0-r1,run04,mps-control,auto,4,4,False,1,Kinetic energy,0.312,4.242,0.6,12001

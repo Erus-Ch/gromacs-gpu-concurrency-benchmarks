@@ -1,0 +1,8 @@
+{
+  "selected": {
+    "variant": "auto",
+    "concurrency": 4,
+    "threads": 1
+  },
+  "selection_rule": "Lowest nominal worker count within 95% of screening peak"
+}

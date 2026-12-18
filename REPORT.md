@@ -1,14 +1,16 @@
-# GROMACS 2026.1 GPU Concurrency Benchmark: RTX PRO 6000 Blackwell vs RTX A4000
+# GROMACS 2026.1 GPU Concurrency Benchmark: RTX PRO 6000, RTX A4000 and RTX 5060
 
 Absolute test dates and time zones are withheld; durations and relative sampling times are retained.
 
 ## Executive findings
 
-This report compares independent RNase simulations on the two existing workstations. `N × T` means N concurrent MD processes, each using one thread-MPI rank and T OpenMP workers. Both studies started from the same scheduled time and then followed separate adaptive schedules.
+This report compares independent RNase simulations across workstations. `N × T` means N concurrent MD processes, each using one thread-MPI rank and T OpenMP workers. The original two studies began together. The RTX 5060 extension ran separately.
 
 - **RTX PRO 6000 Blackwell:** best confirmed ensemble = **8 × 3, MPS on, GPU bonded + CUDA Graphs**, **4711.8 ± 20.9 ns/day** (mean ± sample SD, n=3). This is **2.97×** the fastest confirmed single-MD configuration, or **6.38×** the one-worker auto-bonded baseline. Full-batch throughput was **4417.5 ns/day**.
   CPU-saving candidate: **12 × 1, GPU bonded + CUDA Graphs**, 4556.0 ± 256.8 ns/day using **12 nominal OpenMP workers**, retaining **96.7%** of the confirmed peak. This candidate was selected within 95% of the screening peak and then independently confirmed.
 - **RTX A4000:** best confirmed ensemble = **4 × 2, MPS on, GPU bonded + CUDA Graphs**, **929.3 ± 0.006 ns/day** (mean ± sample SD, n=2). This is **1.13×** the fastest confirmed single-MD configuration, or **1.50×** the one-worker auto-bonded baseline. Full-batch throughput was **912.5 ns/day**.
+- **RTX 5060 8GB:** best confirmed ensemble = **4 × 4, MPS on, auto bonded**, **1251.8 ± 2.4 ns/day** (mean ± sample SD, n=3). This is **1.32×** the fastest confirmed single-MD configuration, or **2.13×** the one-worker auto-bonded baseline. Full-batch throughput was **1218.6 ns/day**.
+  CPU-saving candidate: **4 × 1, auto bonded**, 1225.4 ± 2.9 ns/day using **4 nominal OpenMP workers**, retaining **97.9%** of the confirmed peak. This candidate was selected within 95% of the screening peak and then independently confirmed.
 
 The A4000 paths are effectively tied at approximately 929 ns/day with 4 × 2; the tiny difference does not establish that GPU bonded + Graphs is faster. Auto bonded is also a sensible choice. Its 4 × 1 screen reached approximately 933 ns/day with only four nominal workers, but that CPU-saving option did not receive longer confirmation before the requested early stop.
 
@@ -39,6 +41,7 @@ flowchart LR
 |---|---|
 | `Blackwell-workstation` | Core Ultra 9 285K: 24 cores / 24 logical CPUs; 8 P-cores + 16 E-cores | RTX PRO 6000 Blackwell, approximately 96 GiB |
 | `A4000-workstation` | Xeon w5-2455X: 12 physical cores / 24 logical CPUs | RTX A4000, approximately 16 GiB |
+| `RTX-5060-workstation` | Ryzen 7 5700X: 8 physical cores / 16 logical CPUs | GeForce RTX 5060, 8151 MiB reported |
 
 | Platform detail | Blackwell workstation | A4000 workstation |
 |---|---|---|
@@ -59,7 +62,8 @@ The local CPU is heterogeneous; the remote CPU exposes SMT siblings. The same no
 - Nominal OpenMP budget N×T ≤24; search safety limit 20 processes. MPS/driver helper threads are additional to this nominal worker count.
 - Private MPS pipes, default MPS scheduling, no active-thread percentage partition. Only the experiment-owned controller is stopped.
 - Screening: 80,000 steps, first 20,000 excluded. Confirmation: 200,000 steps, first 40,000 excluded. The initial plan was three repetitions per selected configuration; actual completed repetition counts are reported in the tables.
-- Concurrency expanded through 2, 4, 8 and 12; 16 was added when 12 improved over lower counts by more than 3%; 20 was added if 16 improved by more than 5%. CPU-worker combinations were then explored around each path’s throughput peak.
+- On the original workstations, screening expanded through 2, 4, 8 and 12 jobs, with 16 and 20 added only when throughput continued to improve. CPU-worker combinations were explored around each path’s throughput peak.
+- RTX 5060 extension: Ubuntu 26.04.1 LTS, NVIDIA driver 620.73.04, 145 W configured power limit (default) and the same AVX2 / sm_120 GROMACS executable as the RTX PRO 6000. It used a 16-worker CPU budget and a 768 MiB VRAM reserve plus a 600 MiB-per-job screening estimate. Concurrency increased by two jobs at a time and stopped at the first gain of 3% or less from six jobs onward. The runner checked the power limit throughout. Three longer runs confirmed selected settings.
 - Input copies are benchmark replicas and do not establish independent scientific samples. Earlier experiments are not pooled into these statistics.
 
 The CPU/GPU work balance and launch overhead depend on the system and offload settings; moving all work to the GPU is not universally best. [GROMACS performance guide](https://manual.gromacs.org/documentation/2026.1/user-guide/mdrun-performance.html).
@@ -78,7 +82,7 @@ Each process resets its own counters and reports over its own completion interva
 
 Memory is sampled approximately every five seconds for the study-owned GROMACS processes and the private MPS server only. GPU allocation is summed from their NVML process-memory records; RAM is the sum of their proportional set sizes (PSS), which apportions shared pages instead of counting them once per process. Desktop applications and unrelated system occupancy are excluded. GPU figures include the CUDA context and MPS overhead attributable to these jobs. The small MPS control daemon and Python benchmark harness are outside this memory scope.
 
-Memory sampling was requested after screening had started. Missing earlier measurements remain unreported; available confirmation samples are included below. Reported peaks are sampled maxima, not a guarantee of the instantaneous absolute peak. Units are MiB (1024 MiB = 1 GiB).
+The original studies began memory sampling after screening had started. Missing earlier measurements remain unreported; available confirmation samples are included below. The RTX 5060 extension sampled from launch. Reported peaks are sampled maxima, not a guarantee of the instantaneous absolute peak. Units are MiB (1024 MiB = 1 GiB).
 
 ## Single-trajectory CPU scaling
 
@@ -111,6 +115,11 @@ Dots show completed batches. A setting with only one dot has no estimated standa
 | RTX PRO 6000 Blackwell | GPU bonded + CUDA Graphs | 1 × 4 | off | 3 | 1584.5 ± 114.8 | 1584.5 | 1458.0 | 582 | 179.3 |
 | RTX PRO 6000 Blackwell | GPU bonded + CUDA Graphs | 8 × 3 | on | 3 | 4711.8 ± 20.9 | 589.0 | 4417.5 | 4692 | 967.7 |
 | RTX PRO 6000 Blackwell | GPU bonded + CUDA Graphs | 12 × 1 | on | 3 | 4556.0 ± 256.8 | 379.7 | 4301.3 | 7012 | 1340.6 |
+| RTX 5060 8GB | auto bonded | 1 × 1 | off | 3 | 587.7 ± 0.9 | 587.7 | 566.9 | 138 | 179.5 |
+| RTX 5060 8GB | auto bonded | 1 × 8 | off | 3 | 951.8 ± 1.0 | 951.8 | 896.7 | 138 | 187.9 |
+| RTX 5060 8GB | auto bonded | 4 × 1 | on | 3 | 1225.4 ± 2.9 | 306.4 | 1197.9 | 596 | 544.2 |
+| RTX 5060 8GB | auto bonded | 4 × 4 | on | 3 | 1251.8 ± 2.4 | 312.9 | 1218.6 | 596 | 568.5 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 4 × 2 | on | 3 | 1173.7 ± 2.3 | 293.4 | 1145.2 | 620 | 563.8 |
 
 ## Matched MPS control
 
@@ -119,6 +128,7 @@ The control uses the same configuration and 80,000-step / 20,000-step screening 
 | GPU | Configuration | MPS on, ns/day | MPS off, ns/day | Ratio |
 |---|---|---:|---:|---:|
 | RTX PRO 6000 Blackwell | 8 × 3, GPU bonded + CUDA Graphs | 4851.3 | 2229.2 | 2.18× |
+| RTX 5060 8GB | 4 × 4, auto bonded | 1259.4 | 821.3 | 1.53× |
 
 ## Recommended commands
 
@@ -128,6 +138,7 @@ Use the tested executable rather than assuming the default `gmx` command has CUD
 |---|---|
 | `Blackwell-workstation` | `$GMX_BIN_BLACKWELL` |
 | `A4000-workstation` | `$GMX_BIN_A4000` |
+| `RTX-5060-workstation` | `$GMX_BIN_RTX5060` |
 
 Start a private MPS controller once, then launch each trajectory in a separate directory. Retain the same MPS pipe environment for the controller and its clients. For each selected configuration, use the following core options:
 
@@ -149,6 +160,15 @@ export GMX_CUDA_GRAPH=1
   -nb gpu -pme gpu -bonded gpu -update auto
 ```
 
+**RTX 5060 8GB: 4 × 4**
+
+```bash
+unset GMX_CUDA_GRAPH
+# Run 4 independent jobs, one output directory per job.
+"$GMX" mdrun -s md.tpr -deffnm md -ntmpi 1 -ntomp 4 -pin off \
+  -nb gpu -pme gpu -bonded auto -update auto
+```
+
 `$GMX` should be set to the executable in the table. The benchmark’s `-notunepme`, output suppression and counter resets were measurement controls; production choices should follow the actual system’s validated simulation settings. See `REPRODUCE.md` for an isolated MPS launch and full runner invocation.
 
 ## Bottleneck assessment
@@ -161,7 +181,10 @@ The useful distinction is between CPU preparation/launch work, sharing between G
 | RTX PRO 6000 Blackwell | MPS, auto bonded, one worker per MD: 2 jobs: 1244; 4 jobs: 2152; 8 jobs: 3067; 12 jobs: 3214; 16 jobs: 3287 ns/day. | The curve identifies where adding independent jobs stops providing much throughput. A plateau is consistent with saturation of the shared execution path; it does not identify a specific GPU hardware unit. |
 | RTX A4000 | Auto-bonded single MD: 622 ns/day at one worker; best screened CPU allocation 8 workers: 838 ns/day. GPU-bonded + Graphs at one worker: 649 ns/day. | CPU allocation and the offload/launch path can affect latency. The graph path changes two options together, so this extension does not isolate their individual contributions. |
 | RTX A4000 | MPS, auto bonded, one worker per MD: 2 jobs: 807; 4 jobs: 933; 8 jobs: 935; 12 jobs: 931 ns/day. | The curve identifies where adding independent jobs stops providing much throughput. A plateau is consistent with saturation of the shared execution path; it does not identify a specific GPU hardware unit. |
+| RTX 5060 8GB | Auto-bonded single MD: 590 ns/day at one worker; best screened CPU allocation 8 workers: 956 ns/day. GPU-bonded + Graphs at one worker: 723 ns/day. | CPU allocation and the offload/launch path can affect latency. The graph path changes two options together, so this extension does not isolate their individual contributions. |
+| RTX 5060 8GB | MPS, auto bonded, one worker per MD: 2 jobs: 954; 4 jobs: 1234; 6 jobs: 1212 ns/day. | The curve identifies where adding independent jobs stops providing much throughput. A plateau is consistent with saturation of the shared execution path; it does not identify a specific GPU hardware unit. |
 | RTX PRO 6000 Blackwell | Matched 8 × 3 control: MPS on/off ratio 2.18×. | A large ratio supports GPU process-sharing/scheduling overhead as a material limit without MPS. A near-unity ratio indicates little benefit for this configuration. This control has one run per setting. |
+| RTX 5060 8GB | Matched 4 × 4 control: MPS on/off ratio 1.53×. | A large ratio supports GPU process-sharing/scheduling overhead as a material limit without MPS. A near-unity ratio indicates little benefit for this configuration. This control has one run per setting. |
 
 ### Internal GROMACS timing evidence
 
@@ -175,6 +198,9 @@ The following are arithmetic means of the reported per-process timing percentage
 | RTX A4000 | 1 × 1, auto bonded | 50.2 | 19.8 | 11.0 | n/a |
 | RTX A4000 | 1 × 8, auto bonded | 12.8 | 4.7 | 62.7 | n/a |
 | RTX A4000 | 4 × 2, GPU bonded + CUDA Graphs | 0.0 | 4.5 | 89.7 | 0.7 |
+| RTX 5060 8GB | 1 × 1, auto bonded | 50.7 | 16.8 | 10.8 | n/a |
+| RTX 5060 8GB | 1 × 8, auto bonded | 13.8 | 4.7 | 53.8 | n/a |
+| RTX 5060 8GB | 4 × 4, auto bonded | 13.0 | 3.8 | 68.2 | n/a |
 
 Task-attributed VRAM and RAM peaks describe allocation, not bandwidth. They cannot by themselves diagnose PCIe transfer or device-memory bandwidth. Likewise, a GROMACS GPU-wait timer can include waiting for preceding device work and synchronization; its label alone does not establish a data-transfer bottleneck.
 
@@ -249,6 +275,32 @@ Distinguishing GPU arithmetic from device-memory traffic, PCIe transfer and sync
 | RTX PRO 6000 Blackwell | GPU bonded + CUDA Graphs | 12 × 1 | 12 | on | 4780.9 | 4270.0 |
 | RTX PRO 6000 Blackwell | GPU bonded + CUDA Graphs | 12 × 2 | 24 | on | 4850.4 | 4382.2 |
 | RTX PRO 6000 Blackwell | GPU bonded + CUDA Graphs | 16 × 1 | 16 | on | 4806.9 | 4264.9 |
+| RTX 5060 8GB | auto bonded | 1 × 1 | 1 | off | 589.8 | 539.3 |
+| RTX 5060 8GB | auto bonded | 1 × 2 | 2 | off | 843.6 | 737.4 |
+| RTX 5060 8GB | auto bonded | 1 × 4 | 4 | off | 915.2 | 796.7 |
+| RTX 5060 8GB | auto bonded | 1 × 8 | 8 | off | 956.2 | 825.1 |
+| RTX 5060 8GB | auto bonded | 2 × 1 | 2 | on | 953.8 | 889.2 |
+| RTX 5060 8GB | auto bonded | 2 × 2 | 4 | on | 1155.9 | 1045.2 |
+| RTX 5060 8GB | auto bonded | 2 × 3 | 6 | on | 1168.4 | 1053.8 |
+| RTX 5060 8GB | auto bonded | 2 × 4 | 8 | on | 1171.7 | 1061.4 |
+| RTX 5060 8GB | auto bonded | 4 × 1 | 4 | on | 1233.9 | 1165.5 |
+| RTX 5060 8GB | auto bonded | 4 × 2 | 8 | on | 1252.1 | 1184.4 |
+| RTX 5060 8GB | auto bonded | 4 × 3 | 12 | on | 1252.0 | 1179.8 |
+| RTX 5060 8GB | auto bonded | 4 × 4 | 16 | on | 1259.4 | 1180.7 |
+| RTX 5060 8GB | auto bonded | 6 × 1 | 6 | on | 1211.9 | 1166.6 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 1 × 1 | 1 | off | 723.4 | 652.5 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 1 × 2 | 2 | off | 834.2 | 729.8 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 1 × 4 | 4 | off | 901.6 | 787.9 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 1 × 8 | 8 | off | 943.8 | 816.0 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 2 × 1 | 2 | on | 1064.9 | 979.1 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 2 × 2 | 4 | on | 1118.6 | 1022.1 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 2 × 3 | 6 | on | 1126.9 | 1022.6 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 2 × 4 | 8 | on | 1130.4 | 1030.0 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 4 × 1 | 4 | on | 1173.3 | 1108.8 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 4 × 2 | 8 | on | 1176.1 | 1113.8 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 4 × 3 | 12 | on | 1174.8 | 1109.4 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 4 × 4 | 16 | on | 1175.9 | 1114.6 |
+| RTX 5060 8GB | GPU bonded + CUDA Graphs | 6 × 1 | 6 | on | 1111.7 | 1069.7 |
 
 ## Validation
 
@@ -257,15 +309,17 @@ Distinguishing GPU arithmetic from device-memory traffic, PCIe transfer and sync
 - **RTX A4000 stopping rule:** User requested no additional tests where the trend or plateau was already clear; stopped after the active batch completed. All scheduled screening was already complete. Redundant remaining confirmations, the MPS-off control and the extra CPU-saving follow-up were cancelled. Completed batches were retained; the active batch finished normally before shutdown. Single-run confirmations have no estimated standard deviation.
 - RTX A4000: **35 completed batches, 142 successful MD processes**; independent raw-log audit passed.
   Observed concurrency reached 12; measurement window 0.000–2729.993 seconds relative to this workstation’s first batch. Absolute dates and time zones are withheld.
+- RTX 5060 8GB: **42 completed batches, 114 successful MD processes**; independent raw-log audit passed.
+  Observed concurrency reached 6; measurement window 0.000–2372.239 seconds relative to this workstation’s first batch. Absolute dates and time zones are withheld.
 
 The audit checks normal completion, zero exit status, positive finite rates matching raw logs, requested OpenMP count, timing reset, graph execution where requested, MPS client count, worker budget and absence of NaN/fatal/LINCS warnings. These checks validate benchmark execution; they do not establish physical equilibration or production scientific convergence.
 
 ## Reproducibility files
 
 - `configuration_summary.csv` / `.json`: all grouped measurements.
-- `local-study.json` and `remote-study.json`: per-task rates, command lines, timing and MPS client validation.
-- `extended_benchmark.py`: bounded adaptive runner, including screening, confirmations and matched controls.
-- `local-task-memory.csv` / `remote-task-memory.csv`: task-attributed GPU and PSS memory samples.
+- `data/local-study.json`, `data/remote-study.json` and `data/rtx5060-study.json`: per-task rates, command lines, timing and MPS client validation.
+- `scripts/extended_benchmark.py` and `scripts/benchmark_5060.py`: bounded adaptive runners, including screening, confirmations and matched controls.
+- `data/local-task-memory.csv`, `data/remote-task-memory.csv` and `data/rtx5060-task-memory.csv`: task-attributed GPU and PSS memory samples.
 - Per-task rates, timings and command lines: retained in the study JSON. Extracted internal timing rows: `local-wallcycles.csv` / `remote-wallcycles.csv`.
 - Original MD input copies, energy/trajectory/checkpoint files and runtime logs were deleted at the user’s request after extraction and successful raw-log audits. The audit records are retained; the original logs are no longer distributed.
 - `analyze_extended.py`: this report and figure generator.
